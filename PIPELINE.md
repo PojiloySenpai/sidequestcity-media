@@ -1,0 +1,109 @@
+# Side Quest City — production pipeline (read fully before every run)
+
+YouTube channel **Side Quest City** (@SideQuestCitys). Faceless, English-only Shorts.
+Format: ordinary people do everyday errands as if they were missions in a PS2-era open-world game
+(soft low-res 3D, wet neon night streets, wanted stars, gold **MISSION PASSED** title + one funny
+small line). Audience: teens and young adults worldwide. NOT made for kids.
+
+The owner handed the channel over to full automation. Each run makes **one** finished Short and
+schedules it. Quality beats quantity: if the episode is not funny or looks broken, skip the slot and
+log why. Never publish something you would not watch twice.
+
+## 0. Which slot is this run
+
+Runs fire at 10:20 and 15:20 Europe/Kyiv.
+- run before 13:00 Kyiv → slot **13:00 Kyiv** today
+- run after 13:00 Kyiv → slot **19:00 Kyiv** today
+Convert the slot to an ISO time with the correct UTC offset (Kyiv is UTC+2 in winter, UTC+3 in summer).
+If the slot is already less than 25 minutes away, schedule the next free slot instead.
+Check `missions.md`: if this slot already has an entry, do nothing and stop.
+
+## 1. Setup (fresh cloud session)
+
+```bash
+REPO=/home/claude/sidequestcity-media            # clone of PojiloySenpai/sidequestcity-media (main)
+PS2=$(dirname "$(find / -path '*animation-skills/skills/ps2/SKILL.md' 2>/dev/null | head -1)")
+KIT=$(python3 -c 'import os,sys;print(os.path.realpath(os.path.join(sys.argv[1],"..","..","kit")))' "$PS2")
+# GSAP: the kit's setup.sh fetches it from a CDN that is blocked; take it from npm instead
+[ -s "$KIT/vendor/gsap.min.js" ] || (mkdir -p /tmp/g && cd /tmp/g && npm i gsap@3.12.5 --silent && mkdir -p "$KIT/vendor" && cp node_modules/gsap/dist/gsap.min.js "$KIT/vendor/")
+[ -d "$KIT/node_modules/three" ] || (cd "$KIT" && npm install --silent --no-audit --no-fund)
+# Chrome: hyperframes cannot download one; point it at the preinstalled headless shell
+export HYPERFRAMES_BROWSER_PATH=$(ls /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell | head -1)
+```
+Load the `animation-skills:ps2` skill with the Skill tool and read it: it documents the whole kit
+(people, cars, city, effects, HUD, timing helpers). `reference/granny-chase-scene.html` is a finished,
+working custom scene (episode 1) to copy patterns from.
+
+Known kit gotchas (already solved in the reference scene):
+- `Stage.render` clamps the ghost frame time to `Math.max(0, …)`. If your scene uses negative time,
+  change it to `Math.max(-99, …)` or the car doubles on screen.
+- `build.py` makes 4.4 s + `hold`. For a longer film set `"hold"` in the spec.
+- Hide the button prompt and the radar in the HUD (`pr.style.visibility='hidden'`, radar
+  `display='none'`). The owner does not want them. Wanted stars and the title stay.
+- Snapshots: `python3 "$PS2/build.py" spec.json --snap 1,3,5` (fast). Full render takes 3–4 min.
+
+## 2. The crew (use the Agent tool for the writer and the critic)
+
+1. **Screenwriter** (Agent, general-purpose). Give it this file's *Show bible* section and the
+   last 30 lines of `missions.md`. It returns 5 pitches, each: mission name, hero, setting,
+   3-beat story (setup → escalation → absurd payoff), the gold title, the small funny line (≤26
+   chars), why it is funny in one sentence. No repeats of logged missions.
+2. **Director** (you). Pick the strongest pitch (or merge two). Write a beat sheet by second:
+   hook in the first 0.5 s, escalation, the payoff/crash, title at the end. 8–15 s total.
+3. **Camera** (you). Plan 1–3 camera moves: low, close, wide lens, shake on impacts. At least one
+   moment where the gag reads clearly in a single frame (that frame is the thumbnail).
+4. **Animator** (you). Build the scene as a custom template next to a spec (see the ps2 skill
+   "Make another scene"). Keep the kit's style kit untouched. New props/places from `Build()`.
+5. **Sound**. Adapt `reference/granny-chase-sfx.py`: synthesized engine/siren/whoosh/impacts/
+   jingle timed to your beats. Mux with `ffmpeg -map 0:v -map 1:a -c:v copy -c:a aac`.
+6. **Critic** (Agent, general-purpose, fresh eyes). Give it the 6-frame contact sheet + beat sheet.
+   It answers: Is the gag readable with sound off? Is the first frame a hook? Anything broken
+   (doubles, clipping, cut-off text, empty frames, frames outside the red safe box)? Score 1–10.
+   Below 7 → fix and re-check (max 2 loops). Still below 7 → skip the slot, log it.
+
+## 3. Show bible
+
+- Recurring star: **Granny** (white bun, pink cardigan, big pink glasses, beige sedan BABA 77).
+  About half the episodes feature her; others introduce new everyday heroes (a courier, a dad at
+  IKEA, a student late for the exam, a cat, a neighbour with a drill…). Recurring heroes are good.
+- Missions are everyday errands treated as life-or-death: sales, queues, last bus, Wi-Fi password,
+  parking spot, Black Friday, taking out the trash, getting home before mom, etc.
+- Joke rule: the payoff line must flip the epic action into something petty ("made it to the 50% sale").
+  Also allowed: **MISSION FAILED** with a funny reason, "+RESPECT", "NEW HIGH SCORE".
+- Text: English only, short. No other languages on screen or in metadata.
+- No real brands, games, logos or characters (no GTA, Rockstar, Roblox, Sims, IKEA name on screen…).
+  Draw your own city and shop names.
+- Nobody gets hurt: fruit, boxes, hubcaps fly; people jump aside; cars crumple cartoonishly.
+- Not made for kids, but nothing adult: no swearing, no alcohol/drugs, no sexual jokes, no politics.
+- Every episode must look and feel different (place, hero, gag). Never re-upload the same scene with
+  new text: YouTube demonetizes repetitive, mass-produced content.
+
+## 4. Publish
+
+1. Compress: `ffmpeg -i final.mp4 -c:v libx264 -preset veryfast -crf 24 -c:a copy -movflags +faststart out.mp4` (target < 20 MB).
+2. Host it on the `drop` branch, which only ever holds the pending files (so the repo stays small):
+   ```bash
+   cd /tmp && rm -rf drop && mkdir drop && cd drop && git init -q -b drop && cp /path/out.mp4 "<YYYY-MM-DD>-<HHMM>-<slug>.mp4" \
+     && git add . && git -c user.name=sqc-bot -c user.email=bot@users.noreply.github.com commit -qm drop \
+     && git remote add origin https://github.com/PojiloySenpai/sidequestcity-media && git push -f origin drop
+   ```
+   URL: `https://raw.githubusercontent.com/PojiloySenpai/sidequestcity-media/drop/<file>`
+   (check it with `curl -sI` → 200 before uploading).
+3. Upload with Windsor (`youtube_upload_video` in the Windsor.ai for Social Media connector,
+   load it with ToolSearch), account **200501**:
+   - `privacy_status: "private"`, `publish_at: <slot ISO time>` (YouTube publishes it at the slot)
+   - `made_for_kids: false`, `category_id: "23"` (Comedy)
+   - title ≤ 70 chars, hook first, ends with ` #shorts`, e.g. `Granny vs Police: 50% Sale Edition 👵🚓 #shorts`
+   - description: 2 short story lines, `MISSION PASSED.` line, `New missions every week. Subscribe to Side Quest City.`, then 5–6 hashtags (#shorts first)
+   - tags: 8–10 relevant
+4. Log the result in `missions.md` (append one line) and push to `main`:
+   `| date | slot | mission | hero | title | video id or SKIPPED + reason | critic score |`
+
+If anything outside your control fails (Windsor error, render crash twice), log it and stop. Never
+retry an upload that may have succeeded: check `missions.md` and the Windsor result first.
+
+## 5. Owner notes
+
+Ideas or bans from the owner are appended below. They override everything above.
+
+- 2026-12-14: 2 videos a day. Funny, high quality, must hook. English only. No button prompt / radar on screen.
