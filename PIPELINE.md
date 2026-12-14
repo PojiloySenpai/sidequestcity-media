@@ -112,3 +112,9 @@ retry an upload that may have succeeded: check `missions.md` and the Windsor res
 Ideas or bans from the owner are appended below. They override everything above.
 
 - 2026-12-14: 2 videos a day. Funny, high quality, must hook. English only. No button prompt / radar on screen.
+- 2026-12-14 (owner, after episode 1: 172 views, 1 like, 0 comments in the first 45 min): hook is too slow.
+  1. Hook in the first 0.5 s: hero's face close and moving + a short on-screen mission card that states the stakes (e.g. "MISSION: 50% SALE ENDS IN 60 SEC"). Short English caption text is allowed for this.
+  2. Payoff by 4–5 s, then the gold title and the funny line. Total 8–12 s.
+  3. Make it loop: the last frame should cut cleanly back into the first so viewers rewatch.
+  4. Media manager: right after an episode goes public, post a question comment from the channel under it that invites replies (e.g. "What should Granny's next mission be? 👵 Best idea becomes the next episode").
+  Analysts: verify these with the real retention data as soon as it is available and adjust.
