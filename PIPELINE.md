@@ -42,7 +42,12 @@ Known kit gotchas (already solved in the reference scene):
   `display='none'`). The owner does not want them. Wanted stars and the title stay.
 - Snapshots: `python3 "$PS2/build.py" spec.json --snap 1,3,5` (fast). Full render takes 3–4 min.
 
-## 2. The crew (use the Agent tool for the writer and the critic)
+## 2. The crew
+
+The current roster and every role's brief live in **CREW.md** (HR may change it weekly). Read it and run the
+*Production desk* roles. Also read **RESEARCH.md** (ideas, what works, platform rules) before pitching.
+The defaults below apply when CREW.md does not say otherwise.
+
 
 1. **Screenwriter** (Agent, general-purpose). Give it this file's *Show bible* section and the
    last 30 lines of `missions.md`. It returns 5 pitches, each: mission name, hero, setting,
