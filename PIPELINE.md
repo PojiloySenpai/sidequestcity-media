@@ -11,11 +11,13 @@ log why. Never publish something you would not watch twice.
 
 ## 0. Which slot is this run
 
-Runs fire at 10:20 and 15:20 Europe/Kyiv.
-- run before 13:00 Kyiv → slot **13:00 Kyiv** today
-- run after 13:00 Kyiv → slot **19:00 Kyiv** today
-Convert the slot to an ISO time with the correct UTC offset (Kyiv is UTC+2 in winter, UTC+3 in summer).
+Runs fire at 10:20 and 15:20 Europe/Kyiv. Slots are aimed at the English-speaking audience (US evening / morning):
+- run before 13:00 Kyiv (the 10:20 run) → slot **16:00 Kyiv** today (09:00 New York)
+- run after 13:00 Kyiv (the 15:20 run) → slot **02:00 Kyiv the NEXT calendar day** (19:00 New York the day before)
+Convert the slot to an ISO time with the correct UTC offset: in winter (late Oct to late March) Kyiv is UTC+02:00, in summer UTC+03:00.
+In December use +02:00. Print the final `publish_at` string and double-check it before uploading (an hour of error publishes the video early).
 If the slot is already less than 25 minutes away, schedule the next free slot instead.
+In missions.md write the slot as its Kyiv date and time (for example `2026-12-16 02:00`).
 Check `missions.md`: if this slot already has an entry, do nothing and stop.
 
 ## 1. Setup (fresh cloud session)
@@ -118,3 +120,5 @@ Ideas or bans from the owner are appended below. They override everything above.
   3. Make it loop: the last frame should cut cleanly back into the first so viewers rewatch.
   4. Media manager: right after an episode goes public, post a question comment from the channel under it that invites replies (e.g. "What should Granny's next mission be? 👵 Best idea becomes the next episode").
   Analysts: verify these with the real retention data as soon as it is available and adjust.
+
+- 2026-12-15 (owner): switched posting slots to 16:00 and 02:00 Kyiv to hit the English-speaking audience. One-week test; research desk compares views and likes per 1,000 views by slot against the old 13:00 / 19:00 slots (episodes 1-3) and reports in RESEARCH.md. Episode 3 went public about an hour early, so always check the UTC offset of publish_at.
