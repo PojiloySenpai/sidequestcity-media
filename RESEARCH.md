@@ -46,6 +46,7 @@ Channel: 3 subs, 2208 views.
 ## Viewer ideas
 _(from comments)_
 - (2026-12-14: no viewer comments yet)
+- (2026-12-15: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -54,3 +55,10 @@ _(media manager notes)_
 - Christmas Lights (z1bU-ms7MGY) has no question comment: Windsor has no top-level comment action, only replies. Owner must post it in Studio or we need another route.
 - Playlist "Missions" does not exist and Windsor has no create-playlist action; videos not added. Owner: create it once in Studio, then we add videos.
 - Odd: nothing. No spam, strikes or policy warnings visible.
+
+### 2026-12-15 (media desk, 21:40 Kyiv)
+- Views (lifetime, Data API): Police 1173 (4 likes), Christmas Lights 1078 (6), Parcel SGql2xekAIM 975 (3, ~10 h old, fastest start so far). Cake OUsfZJERwVU is private (0 views). Channel totals lag: 3 subs, 2208 views in the channel table (stale; per-video sum is 3226). Per-day Analytics (views/subs/retention) still returns 0 rows.
+- Comments: 0 from viewers, nothing to reply to, nothing to hide. Still only our own question comment on Police (R6PTQaf2c3Y).
+- Playlist "Missions" still missing and Windsor has no create-playlist action; no videos added. Owner must create it once in Studio.
+- Odd: Cake episode OUsfZJERwVU exists on YouTube as private (uploaded 2026-12-15 13:45 UTC) although missions.md said NOT UPLOADED. Do not upload it again. Could not verify its scheduled publish time (not readable via Windsor); owner should check in Studio that it is set for 2026-12-16 02:00 Kyiv.
+- No spam, strikes or policy warnings visible. No title/description/tag fixes were requested in RESEARCH.md today.
