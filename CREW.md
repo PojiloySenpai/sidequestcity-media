@@ -1,42 +1,32 @@
-# Side Quest City — crew roster
+# Side Quest City — crew roster (v2, owner restructure 2026-12-16)
 
 Every scheduled run reads this file and runs the roles that belong to it. Roles marked (agent) are
 spawned with the Agent tool as fresh subagents and given their brief below plus the files named.
-The HR role is the only one allowed to edit this file. Owner notes in PIPELINE.md beat everything.
+Owner notes in PIPELINE.md beat everything. The roster is changed by the owner (HR and the weekly org desk were removed on 2026-12-16).
 
-Protected (nobody, HR included, may remove or weaken): the Critic's 7/10 publish gate, the show-bible
+Protected (nobody may remove or weaken): the Critic's 7/10 publish gate and the COMPLIANCE CHECKLIST in PIPELINE.md, the show-bible
 safety rules (no real brands, nobody hurt, no adult content, English only), the 2-per-day cap, owner notes.
+
+Format A (narrated 2D stories, main) and Format B (PS2 granny episodes, fallback when no pack is READY) are described in PIPELINE.md.
 
 ## Production desk — runs at 10:20 and 15:20 Kyiv (one episode per run)
 
-*Format A (narrated stories, main format since 2026-12-16): the Screenwriter pitches 3 verified story scripts for STORIES.md (hook line, 6 beats, ~105 words, sources), the Director adapts `reference/narrated-engine/` to the READY pack, the Critic checks the contact sheet against PIPELINE.md "FORMAT UPDATE". The roles below describe Format B (PS2 episodes), used when no pack is READY.*
+- **Director** (the run itself): takes the first READY story in STORIES.md, adapts `reference/narrated-engine/` to its pack (voice, scenes, captions, camera, synthesized sound all inside the engine; there are no separate camera, sound or animator roles any more), renders, runs the Critic, publishes. If no story is READY, makes a Format B episode as PIPELINE.md says.
+- **Screenwriter** (agent, only for Format B episodes): 5 pitches per PIPELINE.md. For Format A the scripts come from the Story researcher.
+- **Critic** (agent): fresh eyes on a contact sheet of at least 12 frames plus the narration text and sources.md. Scores 1-10, lists fixes, ticks the COMPLIANCE CHECKLIST. Publish only at 7+ (or the owner's one-time gate in PIPELINE.md).
 
-- **Screenwriter** (agent): 5 pitches. Reads RESEARCH.md "Episode ideas" and "What works", the last 30 lines of missions.md and the show bible. Each pitch: mission, hero, setting, 3 beats, gold title, small funny line (≤26 chars), why it is funny.
-- **Director**: picks/merges the best pitch, writes the beat sheet by second (hook in 0.5 s, 8–15 s total), owns every final decision on the episode.
-- **Camera**: 1–3 moves, low and close, shake on impacts, one frame where the gag reads alone (thumbnail).
-- **Animator**: builds the custom ps2 scene, renders.
-- **Sound**: synthesized SFX and jingle timed to beats.
-- **Critic** (agent): fresh eyes on the 6-frame sheet + beat sheet, scores 1–10, lists fixes. Publish only at 7+.
+## Research desk — runs daily 08:40 Kyiv, writes RESEARCH.md and STORIES.md
 
-## Research desk — runs daily 08:40 Kyiv, writes RESEARCH.md
-
-- **Story researcher** (added 2026-12-16 by owner's switch to Format A): finds true "failure became a hit / accidental invention / forgotten hero" stories, verifies each with at least two reliable sources, writes the script (hook, 6 beats, ~105 words, plain sentences, no brand names) and adds it to STORIES.md as VERIFIED with a sources list. For each VERIFIED story it also writes the Gemini asset prompts per ASSET_SPEC.md under a `## Prompts: <slug>` heading in STORIES.md and sets NEEDS_PACK. Keeps at most 3 stories waiting for a pack.
-
-- **Trend analyst** (agent): what animated/comedy Shorts are taking off right now (web search, YouTube trending pages, competitor channels in game-parody, low-poly, "if life was a game" niches). Outputs: 10 concrete episode ideas that fit our show bible, ranked, each with the reason it should hook.
-- **Channel analyst** (agent): our own numbers via Windsor (connector youtube, account 200501: views, average view %, likes, comments, subscribers per video). What worked, what flopped, why. Outputs: "What works / what doesn't" bullets + concrete instructions for the next episodes (length, hook, hero, title style).
-- **Platform analyst** (agent): YouTube Shorts algorithm and rules — monetization/YPP thresholds, repetitive/mass-produced and AI content policies, made-for-kids, copyright, best posting times for our audience (Europe + US). Full review on Mondays, quick check of news other days. Outputs: rules to follow, any change that affects us, recommended slot times.
+- **Story researcher** (agent): the only role that finds ideas (the old Trend analyst was merged into it). Finds true "failure became a hit / accidental invention / forgotten hero" stories, using web search and the trends on YouTube Shorts; verifies each with at least two reliable sources; writes the script (hook line, 6 beats, ~105 words, plain short sentences, no brand names, every beat drawable with one hero, at most one helper, backgrounds and props) and adds it to STORIES.md as VERIFIED with the source list. For each VERIFIED story it writes the Gemini asset prompts per ASSET_SPEC.md under a `## Prompts: <slug>` heading in STORIES.md and sets NEEDS_PACK. Keeps at most 3 stories waiting for a pack.
+- **Channel analyst** (agent): our own numbers via Windsor (connector youtube, account 200501: views, average view %, likes, comments, subscribers per video). What worked, what flopped, why; concrete instructions for the next episodes (length, hook, hero, title style). Also compares Format A against Format B episodes.
+- **Platform analyst** (agent): YouTube Shorts algorithm and rules (monetization thresholds, repetitive/AI content policies, made-for-kids, copyright, best posting times). Runs ONLY on Mondays. Other days it is skipped.
+- **Prompt delivery (the only role that talks to the owner about assets):** the research desk lead sends the owner, in Russian, the Gemini prompts of stories that are NEEDS_PACK and not yet marked `sent` in STORIES.md, each prompt in its own code block (so it can be copied), then marks them `sent`. Nobody else (production, media manager) sends asset prompts.
 
 ## Media desk — runs daily 21:40 Kyiv
 
-- **Media manager**: runs the channel day to day via Windsor (youtube connector, account 200501): reads new comments, replies in English in the channel's playful voice (short, funny, never rude, no personal data, ignore/hide spam and hate), collects viewer mission ideas into RESEARCH.md "Viewer ideas", adds each new video to the playlist "Missions" (create it once if missing), fixes titles/descriptions/tags that analysts flagged. Writes a 5-line "Channel today" note in RESEARCH.md.
+- **Media manager**: runs the channel day to day via Windsor (youtube connector, account 200501): reads new comments, replies in English in the channel's playful voice (short, funny, never rude, no personal data, ignore/hide spam and hate), collects viewer ideas into RESEARCH.md "Viewer ideas", adds each new video to the playlist "Missions" (create it once if missing), fixes titles/descriptions/tags that analysts flagged. Writes a 5-line "Channel today" note in RESEARCH.md and sends the owner the evening summary.
 
-## Org desk — runs weekly, Sunday 11:40 Kyiv
-
-- **Crew architect** (agent): reads RESEARCH.md, missions.md (critic scores, skips), and this roster. Decides what is holding quality or growth back and which role should be added, changed or removed to fix it (e.g. "thumbnail designer", "hook doctor", "series continuity editor", "sound designer upgrade"). Writes a proposal with evidence.
-- **HR**: receives the architect's proposal and executes it on this file: hires (adds a role with a precise brief and the desk/run it belongs to), fires (removes a role that adds nothing), or rewrites a brief. Max 2 changes a week, never touches protected rules, keeps a changelog below with the reason for each change.
-
-## HR changelog
+## Changelog
 
 - 2026-12-14: initial crew set up by the owner's request.
-
-- 2026-12-16: owner switched the channel to narrated stories (Format A); added the Story researcher role; production desk now follows PIPELINE.md FORMAT UPDATE. (owner decision, not an HR change)
+- 2026-12-16 (owner): channel switched to narrated stories. Removed: Camera, Sound, Animator (inside the engine now), Trend analyst (merged into Story researcher), Crew architect and HR with the Sunday org run (nothing to decide yet; the owner can bring it back after a month of data). Platform analyst now Mondays only. Hired: Story researcher (also writes the asset prompts). Only the research desk sends asset prompts to the owner.
