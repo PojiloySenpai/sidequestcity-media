@@ -9,6 +9,15 @@ The owner handed the channel over to full automation. Each run makes **one** fin
 schedules it. Quality beats quantity: if the episode is not funny or looks broken, skip the slot and
 log why. Never publish something you would not watch twice.
 
+## FORMAT UPDATE (owner, 2026-12-16): narrated stories are now the main format
+
+The owner approved a new format, **Format A: narrated 2D story Shorts, 30-45 s** (first one: `episodes/2026-12-16-glue-origin/`). Make EVERYTHING of the old PS2 granny format that is below this section **Format B**, kept only as a fallback.
+- Which format this run makes: open `STORIES.md`. If a story has status READY (its pack exists in `packs/<slug>/`), make it as Format A. If none is READY, make a Format B episode exactly as described below, so the channel never goes quiet, and add one line in missions.md: "no READY pack".
+- Format A recipe: read `reference/narrated-engine/README.md`, `ASSET_SPEC.md` and the story's script. Copy the scripts of the reference engine into a work folder and ADAPT them to the story (new voice lines, new scenes with the pack's assets). Do not publish by re-using an old script with new text.
+- Format A critic: same 7/10 gate. The critic gets a contact sheet of at least 12 frames, the narration text, and checks: hook in the first 2 s, every sentence has a matching picture, no frame where the caption covers a mouth, no jerky camera, loop-back last frame, and the COMPLIANCE CHECKLIST (facts need `sources.md` inside the episode folder). Owner note 2026-12-15 (ONE-TIME 9+ gate) still applies to the first NEW episode made after `glue-origin`, whichever format it is in.
+- Upload exactly as in section 4. Title pattern for Format A: hook first, no brand names, ends with ` #shorts`. Description last-but-one line: `Animated story. Narration is a synthetic voice.`
+- The owner's `glue-origin` episode is approved and already rendered (`final.mp4`, `meta.md`, `sources.md`). The 10:20 run on 2026-12-16 must publish THIS episode in the 16:00 slot after the critic's checklist pass (gate 7/10; the owner approved the video personally, so do not remix it), not make a new one. If it is already logged in missions.md, do nothing for it.
+
 ## 0. Which slot is this run
 
 Runs fire at 10:20 and 15:20 Europe/Kyiv. Slots are aimed at the English-speaking audience (US evening / morning):
@@ -136,3 +145,5 @@ The owner wants the channel to follow every YouTube rule. The critic must tick e
 7. **No fake engagement.** No botted views, likes or subs, no sub-for-sub, no "like or something bad happens" prompts. A genuine question in the first comment is fine.
 8. **Volume.** Maximum 2 uploads a day, one per slot. No re-uploading old videos or near-duplicates.
 9. **Unsure about any rule?** Look it up on support.google.com/youtube before publishing. When in doubt, skip and log the reason.
+
+- 2026-12-16 (owner): "переобуваем канал": the channel switches to narrated stories (Format A, see FORMAT UPDATE at the top). Owner generates the asset packs in Gemini and sends them to Claude in his own chat; agents queue stories in STORIES.md and the owner is asked for packs. Smooth camera, no mouth flapping, every sentence illustrated, hook in the first 2 s and a callback ending are owner requirements.
