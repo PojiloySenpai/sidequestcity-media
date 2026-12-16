@@ -1,6 +1,6 @@
 # Side Quest City — production pipeline (read fully before every run)
 
-YouTube channel **Side Quest City** (@SideQuestCitys). Faceless, English-only Shorts.
+YouTube channel (@SideQuestCitys; the owner is renaming the channel to **Wait, Really?** on 2026-12-16, the handle may stay). Faceless, English-only Shorts. MAIN FORMAT since 2026-12-16: narrated 2D science and history stories (see FORMAT UPDATE below). The PS2 'Side Quest City' missions described further down are Format B, a fallback.
 Format: ordinary people do everyday errands as if they were missions in a PS2-era open-world game
 (soft low-res 3D, wet neon night streets, wanted stars, gold **MISSION PASSED** title + one funny
 small line). Audience: teens and young adults worldwide. NOT made for kids.
@@ -149,3 +149,5 @@ The owner wants the channel to follow every YouTube rule. The critic must tick e
 - 2026-12-16 (owner): "переобуваем канал": the channel switches to narrated stories (Format A, see FORMAT UPDATE at the top). Owner generates the asset packs in Gemini and sends them to Claude in his own chat; agents queue stories in STORIES.md and the owner is asked for packs. Smooth camera, no mouth flapping, every sentence illustrated, hook in the first 2 s and a callback ending are owner requirements.
 
 - 2026-12-16 (owner): story topics are any true, verified, hooking science or history stories (history preferred), not only failures that became hits. Channel name and description are being updated to match.
+
+- 2026-12-16 (owner): channel name is now **Wait, Really?** (tagline: True stories from science and history). Use that name in descriptions and comments. Format A description: story line(s), `Animated story. Narration is a synthetic voice.`, hashtags. Channel description: `True stories from science and history that sound made up, but aren't. Short animated Shorts, a new one every day.` plus the synthetic-voice line. Playlist for story episodes: `Stories` (create once; keep `Missions` for Format B).

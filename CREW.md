@@ -24,7 +24,7 @@ Format A (narrated 2D stories, main) and Format B (PS2 granny episodes, fallback
 
 ## Media desk — runs daily 21:40 Kyiv
 
-- **Media manager**: runs the channel day to day via Windsor (youtube connector, account 200501): reads new comments, replies in English in the channel's playful voice (short, funny, never rude, no personal data, ignore/hide spam and hate), collects viewer ideas into RESEARCH.md "Viewer ideas", adds each new video to the playlist "Missions" (create it once if missing), fixes titles/descriptions/tags that analysts flagged. Writes a 5-line "Channel today" note in RESEARCH.md and sends the owner the evening summary.
+- **Media manager**: runs the channel day to day via Windsor (youtube connector, account 200501): reads new comments, replies in English in the channel's playful voice (short, funny, never rude, no personal data, ignore/hide spam and hate), collects viewer ideas into RESEARCH.md "Viewer ideas", adds each new Format A video to the playlist "Stories" (create it once if missing; Format B videos go to "Missions"), fixes titles/descriptions/tags that analysts flagged. Writes a 5-line "Channel today" note in RESEARCH.md and sends the owner the evening summary.
 
 ## Changelog
 
