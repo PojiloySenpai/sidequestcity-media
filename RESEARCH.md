@@ -2,36 +2,26 @@
 
 Updated daily by the research desk (08:40 Kyiv) and the media desk (21:40 Kyiv). Production reads it.
 
-## Episode ideas (ranked)
-_Updated 2026-12-15. Craft-driven picks anchored to trends; no source gives hard data for the PS2/mission niche, so treat them as bets. All follow owner notes (0.5 s hook + mission card, payoff by 4-5 s, 8-12 s, loop). Vary place, hero, gag and camera each time. Christmas ones must go out by Dec 22._
-
-1. **PAY FULL PRICE? NEVER** (Granny, mall, made-up "Mega Mart"): she slides on a cardboard sign past a shopper about to pay full price, grabs the last sweater, tag drops to -50%. Small line: "Saved 4 dollars. Spent 40 on petrol." Hook: "He wanna pay full price" is a live December meme ([startups.co.uk](https://startups.co.uk/news/social-media-trends-december-2026/)); use the idea as on-screen text, never the audio.
-2. **WISH LIST DELIVERY** (new hero: courier Dev, red cap; snowy suburb, 11:58 pm Dec 24): launches a parcel over rooftops, it lands on a doormat, kid's note says "Dear Santa, I want socks." Small line: "Delivered. Signature: a snowman." Absurd-wish format is trending ([startups.co.uk](https://startups.co.uk/news/social-media-trends-december-2026/)).
-3. **WRAP IT IN 10 SECONDS** (new hero: Dad in green sweater): ticking clock, wraps a bike by rolling like a ninja, tag reads "To: Dad". Small line: "Gift wrapped. Tape: gone forever." Last frame = clock reset to 10:00 (clean loop).
-4. **HOME BEFORE MOM TURNS THE LIGHTS OFF** (new hero: teen Mika, slippery winter street): slides under a trailer, climbs in the window as lights go off. Small line: "3 seconds early. Mom: 'Late.'" Bible staple.
-5. **DECORATE THE TREE WITHOUT TOPPLING IT** (Dad, cat, ladder): star clicks on while the tree falls sideways in the background (rewatch bait). Small line: "Star on top. Tree on floor." "Decorate with me" is trending ([blog.mean.ceo](https://blog.mean.ceo/viral-youtube-video-trends-december-2026/)).
-6. **CARRY THE GIFTS, 0 DROPS** (Granny, stairs, 9 bags, cat): MISSION FAILED. Small line: "Cat 1, Gifts 0." Breaks the all-pass pattern; good test for retention/comments.
-7. **SURVIVE THE HOLIDAY QUEUE** (Granny, post office, 47 people): fake sneeze parts the crowd, window shows CLOSED. MISSION FAILED. Small line: "Back of the queue. New quest unlocked."
-8. **WI-FI PASSWORD AT RELATIVES'** (Mika, Christmas dinner): checks router, fridge, cat collar; password is on a giant sign. Small line: "Password: ILoveGrandpa."
-9. **LAST PARKING SPOT** (Granny, Christmas market lot): lower priority, reuses the sedan; keep gag and camera clearly different from the police chase to avoid "repetitive" flags.
-10. **LAST CHRISTMAS TREE** (Granny vs man in a puffer, closing time): backup for Dec 20-23. After Dec 25 switch to New Year ideas (last-minute resolution, midnight countdown).
-
-Format trend notes: retro PS1/PS2 look is an established nostalgia aesthetic ([TechRadar](https://www.techradar.com/sg/features/playstations-retro-filter-confirms-it-early-3d-aesthetics-are-chic-now), [GamesRadar](https://www.gamesradar.com/uk/exploring-the-resurgence-of-the-low-fi-3d-visual-style-of-the-ps1-era/)); "side quest" framing got mainstream attention ([NPR, Aug 2026](https://npr.org/2026/08/19/nx-s1-5936241/feeling-restless-level-up-your-life-start-side-quest)); repeatable animation templates work as series ([anijam.ai](https://www.anijam.ai/blog/youtube-shorts-trends/)); sub-15 s Shorts with hook in 2-3 s ([blog.mean.ceo](https://blog.mean.ceo/viral-youtube-video-trends-december-2026/)). No cited spike for the exact PS2-mission niche.
+## Episode ideas
+Format A (narrated stories) is the only format since 2026-12-16. Story scripts, sources and Gemini prompts live in `STORIES.md`, not here. The old Format B (PS2 granny) idea list was dropped (archived).
 
 ## What works / what doesn't
-_Data as of 2026-12-15 (Windsor youtube, account 200501). Per-video Analytics returned 0 rows (retention, avg view %, shares, subs per video all unavailable yet); impressions/CTR are not in Windsor at all (Studio only). Re-pull in 2-3 days, including the retention curve fields (elapsed_video_time_ratio, audience_watch_ratio)._
+_Data as of 2026-12-16 08:50 Kyiv (Windsor youtube, account 200501; Windsor serves cached data). Per-video and per-day Analytics still return 0 rows: no retention, average view %, shares or subs per video. Impressions/CTR are not in Windsor (Studio only). Re-pull on 2026-12-18 or 12-19; if still empty, the owner reads Studio numbers by hand._
 
 | Video | Length | Views | Likes | Comments |
 |---|---|---|---|---|
-| Granny vs Police (R6PTQaf2c3Y, 12-14 12:55 UTC, manual) | 10 s | 1154 | 4 | 1 (ours) |
-| Granny's Christmas Lights (z1bU-ms7MGY, 12-14 17:00 UTC) | 9 s | 1071 | 6 | 0 |
+| Granny vs Police (R6PTQaf2c3Y), B | 10 s | 1189 (+16) | 4 | 0 viewers |
+| Granny's Christmas Lights (z1bU-ms7MGY), B | 9 s | 1079 (+1) | 6 | 0 |
+| Wish list Parcel (SGql2xekAIM), B | 10 s | 1056 (+81) | 3 | 0 |
+| Cake (OUsfZJERwVU), B | 10 s | not returned by Windsor | - | - |
+| Glue origin (_0L2LEnolHw), **A**, public 2026-12-16 00:07 UTC | 43 s | 50 (a few hours old) | 4 | 0 |
 
-Channel: 3 subs, 2208 views.
-- Evidence (weak, n=2): both get ~1,100 views in a day; Lights gained views faster (+517 vs +39 since the morning check) and has more likes. Uploaded at different times and ep 1 was manual, so no causal claim.
-- Viewers barely engage: likes <1% of views, 0 viewer comments, no replies to our question comment.
-- NOT verified: owner's hook-speed, 8-12 s, loop and mission-card rules (no retention data). Keep them; they are cheap. Average view % above 100 will indicate rewatches.
-- Next episodes: keep 8-12 s, Granny as anchor but add one new hero per few episodes (idea list), outcome-first concrete titles ("... Blacked Out the Street"), change one variable at a time so comparisons stay clean. Don't change the formula on 2 videos.
-- Open: ep 2 lacks the question comment (Windsor can't post top-level comments; owner posts in Studio).
+Channel table: 4 subs (was 3), 3305 views (lags; per-video sum 3374).
+- Format B: all three Shorts stalled at ~1,050-1,200 views and <0.5% likes; the early burst looks like seeding that does not carry on (Lights +1, Police +16 in a day). Evidence cannot rank them by hero, gag or slot.
+- Format A: glue-origin has 4 likes on 50 views (8%), far above Format B. n=1 and a few hours old, so a hint only. Judge at 24 h and after 3 episodes.
+- No flop/take-off call (threshold: >3x or <1/3 of the other videos' views at the same age; no same-age data available).
+- Next episodes: narrated Shorts of 35-45 s, hook line with the twist in the first 2 s, a different story and shape each time, curiosity-style title ending ` #shorts`. Slots stay 16:00 / 02:00 Kyiv for at least 3 more days; the slot comparison needs per-video data that is not available yet.
+- Open checks for the owner in Studio: (1) Windsor returns the channel name as "Oops, It Worked", not "Wait, Really?" (may be a stale cache); (2) Windsor reports privacy_status `private` for Police, Lights and Parcel (they still gain views, so likely a stale field) and `video_count` 1; (3) Cake should be public after its 2026-12-16 02:00 slot, Windsor does not list it.
 
 ## Platform rules & timing
 - Slots: 13:00 and 19:00 Kyiv (current).
