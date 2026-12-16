@@ -147,3 +147,5 @@ The owner wants the channel to follow every YouTube rule. The critic must tick e
 9. **Unsure about any rule?** Look it up on support.google.com/youtube before publishing. When in doubt, skip and log the reason.
 
 - 2026-12-16 (owner): "переобуваем канал": the channel switches to narrated stories (Format A, see FORMAT UPDATE at the top). Owner generates the asset packs in Gemini and sends them to Claude in his own chat; agents queue stories in STORIES.md and the owner is asked for packs. Smooth camera, no mouth flapping, every sentence illustrated, hook in the first 2 s and a callback ending are owner requirements.
+
+- 2026-12-16 (owner): story topics are any true, verified, hooking science or history stories (history preferred), not only failures that became hits. Channel name and description are being updated to match.
