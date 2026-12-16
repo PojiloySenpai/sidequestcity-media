@@ -37,6 +37,7 @@ Channel table: 4 subs (was 3), 3305 views (lags; per-video sum 3374).
 _(from comments)_
 - (2026-12-14: no viewer comments yet)
 - (2026-12-15: still no viewer comments, no ideas to collect)
+- (2026-12-16: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -52,3 +53,10 @@ _(media manager notes)_
 - Playlist "Missions" still missing and Windsor has no create-playlist action; no videos added. Owner must create it once in Studio.
 - Odd: Cake episode OUsfZJERwVU exists on YouTube as private (uploaded 2026-12-15 13:45 UTC) although missions.md said NOT UPLOADED. Do not upload it again. Could not verify its scheduled publish time (not readable via Windsor); owner should check in Studio that it is set for 2026-12-16 02:00 Kyiv.
 - No spam, strikes or policy warnings visible. No title/description/tag fixes were requested in RESEARCH.md today.
+
+### 2026-12-16 (media desk, 21:40 Kyiv)
+- Views (lifetime, cached Data API): Police 1217 (4 likes), Lights 1132 (6), Cake A7aH5OaV0cg 1078 (7, public 09:12 UTC), Parcel 1062 (3), MOM fZQigt1T0_A 998 (7, public 12:22 UTC, ~11 s), "Bet I can hit the 5th floor?! ⚽😳" HaGCyz_LVps 960 (11 likes, public 16:06 UTC, 13 s; not in missions.md, apparently made by the owner). Sum 6447 views, 38 likes, 1 comment (ours). Channel table: 6 subs, 6 videos (its view_count 87 is stale/wrong). Per-day Analytics still 0 rows (no daily views, subs, retention).
+- Best like rate: 5th-floor (11 likes on 960 views in ~5 h), then MOM and Cake (7 each). Same recipe as the MOM benchmark: a relatable "oh no" in one line.
+- Comments: 0 from viewers; nothing to reply to or hide. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing; Windsor has no create-playlist action and no playlist id exists, so no episodes could be added. Owner must create it in Studio once; then we add all 6 videos.
+- Windsor serves cached data (no refresh on plan); the add_repo tool was absent, but the repo was already cloned, so work went ahead. snow-drift episode still not uploaded (daily limit); not this desk's job.
