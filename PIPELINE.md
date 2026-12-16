@@ -1,6 +1,6 @@
 # Side Quest City — production pipeline (read fully before every run)
 
-YouTube channel (@SideQuestCitys; the owner is renaming the channel to **Wait, Really?** on 2026-12-16, the handle may stay). Faceless, English-only Shorts. Main format again (owner, 2026-12-16 11:06): the PS2 'Side Quest City' missions described below.
+YouTube channel **Side Quest City** (@SideQuestCitys; the short-lived rename to "Wait, Really?" was undone by the owner on 2026-12-16). Faceless, English-only Shorts. Main format again (owner, 2026-12-16 11:06): the PS2 'Side Quest City' missions described below.
 Format: ordinary people do everyday errands as if they were missions in a PS2-era open-world game
 (soft low-res 3D, wet neon night streets, wanted stars, gold **MISSION PASSED** title + one funny
 small line). Audience: teens and young adults worldwide. NOT made for kids.

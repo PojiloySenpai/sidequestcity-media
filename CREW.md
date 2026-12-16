@@ -34,4 +34,4 @@ safety rules (no real brands, nobody hurt, no adult content, English only), the 
 ## HR changelog
 
 - 2026-12-14: initial crew set up by the owner's request.
-- 2026-12-16 (owner, 11:06): "возвращаем старую тематику": crew restored to the Format B roster above (PS2 granny/everyday missions are the only format again). Format A (narrated stories) is archived, its engine stays in reference/narrated-engine/. The org desk (HR, Sundays) stays DISABLED until the owner asks for it back. Research desk keeps running but works on episode ideas (Trend analyst) instead of story scripts; the Story researcher and asset prompts to the owner are OFF.
+- 2026-12-16 (owner, 11:06): "возвращаем старую тематику": crew restored to the Format B roster above (PS2 granny/everyday missions are the only format again). Format A (narrated stories) is archived, its engine stays in reference/narrated-engine/. The org desk (HR, Sundays 11:40) is enabled again, as before. Research desk keeps running but works on episode ideas (Trend analyst) instead of story scripts; the Story researcher and asset prompts to the owner are OFF.
