@@ -8,7 +8,7 @@ The Screenwriter and the Story Researcher fill this file. The production run tak
 | slug | status | hook line | sources |
 |---|---|---|---|
 | glue-origin | MADE 2026-12-16 | This man made the worst glue ever, and the world still can't live without it. | episodes/2026-12-16-glue-origin/sources.md |
-| earth-measured-with-stick | NEEDS_PACK `sent` | Two thousand years ago, a librarian measured the whole Earth with a stick. | stories-sources/earth-measured-with-stick.md |
+| earth-measured-with-stick | READY (pack in packs/earth-measured-with-stick/) | Two thousand years ago, a librarian measured the whole Earth with a stick. | stories-sources/earth-measured-with-stick.md |
 | ocean-floor-map | NEEDS_PACK `sent` | She wasn't allowed on the ship, so she mapped the ocean floor from her desk. | stories-sources/ocean-floor-map.md |
 | sea-clock-carpenter | NEEDS_PACK `sent` | The sea's biggest puzzle was solved by a carpenter with a clock. | stories-sources/sea-clock-carpenter.md |
 
