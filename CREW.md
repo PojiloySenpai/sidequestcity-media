@@ -7,12 +7,11 @@ Owner notes in PIPELINE.md beat everything. The roster is changed by the owner (
 Protected (nobody may remove or weaken): the Critic's 7/10 publish gate and the COMPLIANCE CHECKLIST in PIPELINE.md, the show-bible
 safety rules (no real brands, nobody hurt, no adult content, English only), the 2-per-day cap, owner notes.
 
-Format A (narrated 2D stories, main) and Format B (PS2 granny episodes, fallback when no pack is READY) are described in PIPELINE.md.
+Format A (narrated 2D stories) is the only format. Format B (PS2 granny episodes) is archived (owner, 2026-12-16).
 
 ## Production desk — runs at 10:20 and 15:20 Kyiv (one episode per run)
 
-- **Director** (the run itself): takes the first READY story in STORIES.md, adapts `reference/narrated-engine/` to its pack (voice, scenes, captions, camera, synthesized sound all inside the engine; there are no separate camera, sound or animator roles any more), renders, runs the Critic, publishes. If no story is READY, makes a Format B episode as PIPELINE.md says.
-- **Screenwriter** (agent, only for Format B episodes): 5 pitches per PIPELINE.md. For Format A the scripts come from the Story researcher.
+- **Director** (the run itself): takes the first READY story in STORIES.md, adapts `reference/narrated-engine/` to its pack (voice, scenes, captions, camera, synthesized sound all inside the engine; there are no separate camera, sound or animator roles any more), renders, runs the Critic, publishes. If no story is READY, skips the slot and logs it (Format B is archived, no fallback).
 - **Critic** (agent): fresh eyes on a contact sheet of at least 12 frames plus the narration text and sources.md. Scores 1-10, lists fixes, ticks the COMPLIANCE CHECKLIST. Publish only at 7+ (or the owner's one-time gate in PIPELINE.md).
 
 ## Research desk — runs daily 08:40 Kyiv, writes RESEARCH.md and STORIES.md
@@ -31,3 +30,4 @@ Format A (narrated 2D stories, main) and Format B (PS2 granny episodes, fallback
 - 2026-12-14: initial crew set up by the owner's request.
 - 2026-12-16 (owner): channel switched to narrated stories. Removed: Camera, Sound, Animator (inside the engine now), Trend analyst (merged into Story researcher), Crew architect and HR with the Sunday org run (nothing to decide yet; the owner can bring it back after a month of data). Platform analyst now Mondays only. Hired: Story researcher (also writes the asset prompts). Only the research desk sends asset prompts to the owner.
 - 2026-12-16 (owner): topic scope widened from failure-to-hit inventions to any hooking true science or history story (see STORIES.md).
+- 2026-12-16 (owner): Format B fallback switched off; slots without a READY pack are skipped. Screenwriter role removed (scripts come from the Story researcher).
