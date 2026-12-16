@@ -1,0 +1,2 @@
+Sources: WorldHistory.org "Eratosthenes"; APS News, June 2006, "Eratosthenes measures Earth". See stories-sources/earth-measured-with-stick.md.
+Claims: head librarian in Alexandria (~240 BCE); well lit to the bottom at summer solstice noon; stick shadow ~7.2 deg = 1/50 circle; ~5,000 stadia; 50 x 5,000 = 250,000 stadia. Accuracy depends on the stadion length (disputed), so the video says "depending on the stadion, close to the real size".
