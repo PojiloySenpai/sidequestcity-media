@@ -1,6 +1,6 @@
 # Side Quest City — production pipeline (read fully before every run)
 
-YouTube channel (@SideQuestCitys; the owner is renaming the channel to **Wait, Really?** on 2026-12-16, the handle may stay). Faceless, English-only Shorts. MAIN FORMAT since 2026-12-16: narrated 2D science and history stories (see FORMAT UPDATE below). The PS2 'Side Quest City' missions described further down are Format B, a fallback.
+YouTube channel (@SideQuestCitys; the owner is renaming the channel to **Wait, Really?** on 2026-12-16, the handle may stay). Faceless, English-only Shorts. Main format again (owner, 2026-12-16 11:06): the PS2 'Side Quest City' missions described below.
 Format: ordinary people do everyday errands as if they were missions in a PS2-era open-world game
 (soft low-res 3D, wet neon night streets, wanted stars, gold **MISSION PASSED** title + one funny
 small line). Audience: teens and young adults worldwide. NOT made for kids.
@@ -9,14 +9,9 @@ The owner handed the channel over to full automation. Each run makes **one** fin
 schedules it. Quality beats quantity: if the episode is not funny or looks broken, skip the slot and
 log why. Never publish something you would not watch twice.
 
-## FORMAT UPDATE (owner, 2026-12-16): narrated stories are now the main format
+## FORMAT (owner, 2026-12-16 11:06): back to the original PS2 missions
 
-The owner approved a new format, **Format A: narrated 2D story Shorts, 30-45 s** (first one: `episodes/2026-12-16-glue-origin/`). Everything of the old PS2 granny format below this section is **Format B**, ARCHIVED: not to be produced any more.
-- Which format this run makes: open `STORIES.md`. If a story has status READY (its pack exists in `packs/<slug>/`), make it as Format A. If none is READY, DO NOT make anything: skip the slot and add one line in missions.md: "SKIPPED: no READY pack" (owner decision 2026-12-16: no more Format B granny episodes; the Format B text below is archived for reference only).
-- Format A recipe: read `reference/narrated-engine/README.md`, `ASSET_SPEC.md` and the story's script. Copy the scripts of the reference engine into a work folder and ADAPT them to the story (new voice lines, new scenes with the pack's assets). Do not publish by re-using an old script with new text.
-- Format A critic: same 7/10 gate. The critic gets a contact sheet of at least 12 frames, the narration text, and checks: hook in the first 2 s, every sentence has a matching picture, no frame where the caption covers a mouth, no jerky camera, loop-back last frame, and the COMPLIANCE CHECKLIST (facts need `sources.md` inside the episode folder). Owner note 2026-12-15 (ONE-TIME 9+ gate) still applies to the first NEW episode made after `glue-origin`, whichever format it is in.
-- Upload exactly as in section 4. Title pattern for Format A: hook first, no brand names, ends with ` #shorts`. Description last-but-one line: `Animated story. Narration is a synthetic voice.`
-- The owner's `glue-origin` episode is approved and already rendered (`final.mp4`, `meta.md`, `sources.md`). The 10:20 run on 2026-12-16 must publish THIS episode in the 16:00 slot after the critic's checklist pass (gate 7/10; the owner approved the video personally, so do not remix it), not make a new one. If it is already logged in missions.md, do nothing for it.
+The narrated-story experiment (Format A: `glue-origin`, `earth-measured-with-stick`) did not take off, so the owner returned the channel to **Format B: PS2-style everyday missions** (granny, Dad, courier Dev, 8-15 s, MISSION PASSED / FAILED). Format B is the ONLY format again; Format A is ARCHIVED (engine in `reference/narrated-engine/`, packs in `packs/`, do not produce it, do not ask the owner for asset packs). Use sections 1-6 below as before; the title pattern is the old one (hook first, ends with ` #shorts`) and the description follows the old pattern. The episodes `glue-origin` and `earth-measured-with-stick` were uploaded by the owner himself: never upload them. If no episode passes the Critic's 7/10 gate, skip the slot and log why.
 
 ## 0. Which slot is this run
 
@@ -151,3 +146,4 @@ The owner wants the channel to follow every YouTube rule. The critic must tick e
 - 2026-12-16 (owner): story topics are any true, verified, hooking science or history stories (history preferred), not only failures that became hits. Channel name and description are being updated to match.
 
 - 2026-12-16 (owner): channel name is now **Wait, Really?** (tagline: True stories from science and history). Use that name in descriptions and comments. Format A description: story line(s), `Animated story. Narration is a synthetic voice.`, hashtags. Channel description: `True stories from science and history that sound made up, but aren't. Short animated Shorts, a new one every day.` plus the synthetic-voice line. Playlist for story episodes: `Stories` (create once; keep `Missions` for Format B).
+- 2026-12-16 11:06 (owner): "возвращаем старую тематику": Format B (PS2 missions) is the only format again; narrated stories are archived. The channel name in Studio is changed back by the owner (Side Quest City). Ignore the earlier owner notes about Format A, the 9/10 gate for the next story episode, the "Stories" playlist and the channel name "Wait, Really?". Playlist for episodes: "Missions".
