@@ -52,6 +52,7 @@ _(from comments)_
 - (2026-12-14: no viewer comments yet)
 - (2026-12-15: still no viewer comments, no ideas to collect)
 - (2026-12-16: still no viewer comments, no ideas to collect)
+- (2026-12-17: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -74,3 +75,10 @@ _(media manager notes)_
 - Comments: 0 from viewers; nothing to reply to or hide. No spam, strikes or policy warnings visible.
 - Playlist "Missions": still missing; Windsor has no create-playlist action and no playlist id exists, so no episodes could be added. Owner must create it in Studio once; then we add all 6 videos.
 - Windsor serves cached data (no refresh on plan); the add_repo tool was absent, but the repo was already cloned, so work went ahead. snow-drift episode still not uploaded (daily limit); not this desk's job.
+
+### 2026-12-17 (media desk, 21:40 Kyiv)
+- Numbers (cached Data API, plan has no refresh): 5th floor HaGCyz_LVps 1480 views / 10 likes (best, relatable first-person bet title), Police 1237 (4), Lights 1139 (6), Cake 1084 (7), Parcel 1070 (3), MOM 1002 (7). Channel: 5 subs, 6 public videos, 7019 views (+37 vs this morning). Per-day Analytics still only the 12-14 rows (no daily views/subs).
+- Comments: 0 from viewers on all videos (only our own question on Police); nothing to reply to or hide. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing, Windsor has no create-playlist action; no episodes added. Owner: create it in Studio once, then we add all videos.
+- Episodes: reply-all (PNvoxTbp5K4) scheduled 16:00 Kyiv, not visible in Windsor's cached list yet (cannot verify it went public); snow-drift did not go out (daily limit); report-card is ready for 02:00 12-18 but not uploaded (limit). Not this desk's job.
+- No title/description/tag fixes requested in RESEARCH.md today; nothing changed on YouTube.
