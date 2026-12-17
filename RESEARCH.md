@@ -3,35 +3,49 @@
 Updated daily by the research desk (08:40 Kyiv) and the media desk (21:40 Kyiv). Production reads it.
 
 ## Episode ideas
-Format A (narrated stories) is the only format since 2026-12-16. Story scripts, sources and Gemini prompts live in `STORIES.md`, not here. The old Format B (PS2 granny) idea list was dropped (archived).
+_Trend analyst, 2026-12-17. Format B only. Evidence caveat: search gave guides and channel pages, not live view counts; the ranking leans on our own benchmark (MOM, 5th floor). All ideas: 8-15 s seamless loop (same sound, no fade), first-frame hook text, one gag, young hero or Granny/Dad/Dev, no brands, nobody hurt. Alternate PASSED / FAILED / WASTED endings and heroes between runs._
+1. **BATTERY 1%** (Mia, 16, street): hook "PHONE 1%. BUS IN 40 SEC." She hunts for an outlet, plugs into a bus-stop lamp, phone hits 2%, bus leaves. FAILED / "IT WAS 2% OF HOPE". Loop: phone buzzes at 1% again. Everyone knows the dread; the countdown reads at a glance.
+2. **WI-FI HUNT** (Leo, 17, hallway): hook "WI-FI PASSWORD: ???" Sneaks past neighbours' doors with a signal-bars HUD, finds the password on a sticky note on the router. PASSED / "PASSWORD: PASSWORD123". Loop: router reboots.
+3. **THE LAST SLICE** (Dev, office kitchen): hook "ONE SLICE LEFT. 3 PEOPLE." Standoff, Dev grabs the box, it is empty, note says "sorry". FAILED / "THE NOTE WAS LUNCH". Loop: new pizza box arrives.
+4. **GROUP PROJECT** (Sam, 15, classroom): hook "GROUP PROJECT: 4 PEOPLE. 1 WORKING." Three teammates frozen (sleep, phone, doodle), Sam fills the progress bar alone, teacher praises "great teamwork". WASTED / "CARRIED. NO XP." Loop: new project text.
+5. **SNOOZE x9** (Nina, 18, bedroom): hook "ALARM #9. SHE'S LATE." Sprint-dress montage, arrives at school; it is Sunday. FAILED / "TODAY IS SUNDAY". Loop: alarm rings again.
+6. **SELF-CHECKOUT** (Granny, supermarket, no police/car): hook "UNEXPECTED ITEM IN BAGGING AREA". Beeps and wanted stars rise per retry, staff approves, Granny bows. PASSED / "THE MELON WAS INNOCENT".
+7. **HIDE THE TEST** (Max, 14, hallway): hook "REPORT CARD: 3 D's. DAD HOME IN 10." Stealth HUD, hides card in a book, Dad opens exactly that book: "nice, you're studying". PASSED / "DAD WAS PROUD. WEIRD."
+8. **SPOILER ALERT** (Zoe, 17): hook "DON'T SPOIL THE FINALE". Dodges spoiler bubbles, cornered by a friend who whispers "I haven't seen it either". PASSED / "NOBODY KNOWS NOTHING".
+9. **FRIDGE RAID, 3 AM** (Dad, kitchen): hook "SNACK RUN. NO NOISE." Fridge alarm beeps, a cat on the counter "watches". FAILED / "THE CAT SAW EVERYTHING". Risk: same hero and room as the cake episode; use after a gap or swap hero.
+10. **PARKING SPOT** (Granny, mall lot): hook "LAST SPOT. 2 CARS." Rock-paper-scissors HUD, Granny wins; 40 spots were free. PASSED / "THERE WERE 40 SPOTS". Closest to old Granny shapes: use last.
 
 ## What works / what doesn't
-_Data as of 2026-12-16 08:50 Kyiv (Windsor youtube, account 200501; Windsor serves cached data). Per-video and per-day Analytics still return 0 rows: no retention, average view %, shares or subs per video. Impressions/CTR are not in Windsor (Studio only). Re-pull on 2026-12-18 or 12-19; if still empty, the owner reads Studio numbers by hand._
+_Channel analyst, 2026-12-17 (Windsor youtube, account 200501, cache around 06:41 UTC; lifetime Data API numbers). Per-day Analytics returned rows for the first time, but only for Police and Lights on 12-14; the other four lag 2-3 days. Re-pull 12-18/19._
 
-| Video | Length | Views | Likes | Comments |
-|---|---|---|---|---|
-| Granny vs Police (R6PTQaf2c3Y), B | 10 s | 1189 (+16) | 4 | 0 viewers |
-| Granny's Christmas Lights (z1bU-ms7MGY), B | 9 s | 1079 (+1) | 6 | 0 |
-| Wish list Parcel (SGql2xekAIM), B | 10 s | 1056 (+81) | 3 | 0 |
-| Cake (OUsfZJERwVU), B | 10 s | not returned by Windsor | - | - |
-| Glue origin (_0L2LEnolHw), **A**, public 2026-12-16 00:07 UTC | 43 s | 50 (a few hours old) | 4 | 0 |
+| Video | Len | Public (UTC) | Views | Likes | Like rate |
+|---|---|---|---|---|---|
+| Granny vs Police R6PTQaf2c3Y | 10 s | 12-14 | 1232 | 4 | 0.32% |
+| Christmas Lights z1bU-ms7MGY | 9 s | 12-14 | 1136 | 6 | 0.53% |
+| Parcel SGql2xekAIM | 10 s | 12-15 | 1064 | 3 | 0.28% |
+| Cake A7aH5OaV0cg | 10 s | 12-16 09:12 | 1082 | 7 | 0.65% |
+| MOM fZQigt1T0_A | 11 s | 12-16 12:22 | 1004 | 7 | 0.70% |
+| 5th floor HaGCyz_LVps | 13 s | 12-16 16:06 | **1464** (+504 in ~1 day) | 10 | 0.68% |
 
-Channel table: 4 subs (was 3), 3305 views (lags; per-video sum 3374).
-- Format B: all three Shorts stalled at ~1,050-1,200 views and <0.5% likes; the early burst looks like seeding that does not carry on (Lights +1, Police +16 in a day). Evidence cannot rank them by hero, gag or slot.
-- Format A: glue-origin has 4 likes on 50 views (8%), far above Format B. n=1 and a few hours old, so a hint only. Judge at 24 h and after 3 episodes.
-- No flop/take-off call (threshold: >3x or <1/3 of the other videos' views at the same age; no same-age data available).
-- Next episodes: narrated Shorts of 35-45 s, hook line with the twist in the first 2 s, a different story and shape each time, curiosity-style title ending ` #shorts`. Slots stay 16:00 / 02:00 Kyiv for at least 3 more days; the slot comparison needs per-video data that is not available yet.
-- Open checks for the owner in Studio: (1) Windsor returns the channel name as "Oops, It Worked", not "Wait, Really?" (may be a stale cache); (2) Windsor reports privacy_status `private` for Police, Lights and Parcel (they still gain views, so likely a stale field) and `video_count` 1; (3) Cake should be public after its 2026-12-16 02:00 slot, Windsor does not list it.
+Channel: 5 subs (6 yesterday), 6 videos, 6982 views (channel total now consistent). Format A videos (glue-origin, earth-measured) are no longer returned by Windsor.
+- Real watching, not bounces: Police avg view 15.3 s on a 10 s video (129%), Lights 21.2 s (192%), i.e. 1-2 loops per view; 0 shares; Lights gained 2 subs. Loops work.
+- Five of six videos flatlined at about 1,000-1,250 within a day (+1 to +15/day after): a seeded burst, then no algorithmic push. Only 5th floor is still growing (1.3-1.4x the others): early lead, not a take-off (needs >3x at the same age; no same-age data). Nothing flopped.
+- Better like rate (0.65-0.70%) for first-person, relatable "oh no" titles (MOM, 5th floor, Cake) than for third-person descriptive ones (Granny vs Police, Parcel: 0.28-0.32%).
+- Next episodes: first-person or challenge title, 4-8 words, one emoji, ending ` #shorts`; 11-13 s, first-frame hook text, clean loop (same sound, no fade); a bet or question to invite comments (0 viewer comments in 6 videos); fresh hero and setting each time; no snow/shovel (queued snow-drift) and no Granny twice in a row.
+- Owner checks in Studio: where the Format A uploads went; delete private duplicates (Cake OUsfZJERwVU, earth-measured copy nBkAY7NBs1Q); create the playlist "Missions" (Windsor cannot).
+- Slot test (16:00 / 02:00 Kyiv vs 13:00 / 19:00): still not decidable without per-video day data.
 
 ## Platform rules & timing
-- Slots: 13:00 and 19:00 Kyiv (current).
-- **Monetization change 2027-02-01:** Shorts ad/subscription revenue share only for channels with >=10M qualified Shorts views in 90 days; new YPP applicants need 8,000 watch hours/365 d or 20M Shorts views/90 d. Existing members keep YPP; sub-threshold channels get new incentive programs (details pending). We are far below: optimise for growth and retention, not Shorts revenue ([YouTube blog](https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/), [Tubefilter](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/)).
-- Inauthentic/mass-produced content (watch item, our practice OK): content must vary materially between videos; policy text reworded Jul 2026 around "generic or repetitive" (third-party summaries: [channelterminated](https://channelterminated.com/demonetized/inauthentic-content/), [outlierkit](https://outlierkit.com/resources/youtube-algorithm-updates/)). Our rule (new place/hero/gag each episode, no re-skinned re-uploads) is the right defence.
-- Originality: since 2026-10-01 Shorts recommendations further prioritise original content; re-uploads get less reach ([air.io](https://air.io/en/trending/youtube-algorithm-in-2026-month-by-month-changes-that-affect-your-views)).
-- AI disclosure unchanged (disclose realistic altered/synthetic content; upload survey since 2026-05-27). Stylised 3D likely not covered; check that Windsor upload leaves `containsSyntheticMedia` unset/false only because content is clearly stylised, and answer honestly if asked.
-- Music: AI-made tracks excluded from Premium payouts (2026-12-04); we use only our own synthesized SFX, fine. Made-for-kids stays false. No Shorts length change found.
-- New tools: Shorts series (from 2026-11-19), custom Shorts thumbnails in Studio mobile (2026-11-23).
-- Timing ([Buffer](https://buffer.com/resources/best-time-to-post-on-youtube/), long-form+Shorts mixed): Thu-Sat best, Mon-Tue weakest, evenings 18:00-23:00 local peak. 19:00 Kyiv = 18:00 CET / 12:00 US Eastern. Suggestion to test (not a change yet): move second slot to 20:00-21:00 Kyiv; judge with our own Analytics, since Shorts timing matters little.
+_Platform analyst, short check 2026-12-17: no policy or algorithm change found after 2026-12-04._
+- Slots in use: 16:00 and 02:00 Kyiv (owner test since 2026-12-15).
+- **Monetization change 2027-02-01:** Shorts revenue share only for channels with >=10M qualified Shorts views in 90 days; new YPP applicants need 8,000 watch hours/365 d or 20M Shorts views/90 d. We are far below: optimise for growth and retention ([YouTube blog](https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/), [Tubefilter](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/)).
+- Inauthentic/mass-produced content (third-party: [TechCrunch 2026-07-20](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/), [Tubefilter 2026-07-13](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/)): content must vary materially; our rule (new place/hero/gag, no re-skinned re-uploads) is the defence.
+- Originality: re-uploaded Shorts get less reach since Oct 2026 ([Android Headlines](https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html)).
+- AI disclosure unchanged ([YouTube blog 2026-05-27](https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/?pubDate=20260527)); a third-party headline says YouTube may auto-label AI video (unverified). Stylised 3D likely not covered; answer honestly if asked.
+- Shorts length: up to 3 minutes ([YouTube Help](https://support.google.com/youtube/answer/15424877)); a Short over 1 min with a copyright claim is blocked. We use only own synthesized SFX; made-for-kids stays false.
+- Watch item (not new): YouTube can override the made-for-kids setting for child-looking animation, which switches off comments and personalised ads and can only be appealed ([PPC Land, 2026-04-25, third-party](https://ppc.land/youtubes-coppa-deadline-hits-what-the-audience-setting-rules-really-mean/)). Keep jokes adult-relatable (phone, parents, work, school); if Studio shows an unexplained "made for kids" label or comments vanish, appeal.
+- Tools: Shorts series (2026-11-19), custom Shorts thumbnails in Studio mobile (2026-11-23).
+- Timing ([Buffer](https://buffer.com/resources/best-time-to-post-on-youtube/), mixed long-form and Shorts): Thu-Sat best, Mon-Tue weakest, evenings local peak. No change recommended; keep 16:00 / 02:00 until own per-video data exists.
 
 ## Viewer ideas
 _(from comments)_
