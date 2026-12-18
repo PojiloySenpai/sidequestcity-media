@@ -87,3 +87,11 @@ _(media manager notes)_
 - Playlist "Missions": still missing, Windsor has no create-playlist action; no episodes added. Owner: create it in Studio once, then we add all videos.
 - Episodes: reply-all (PNvoxTbp5K4) scheduled 16:00 Kyiv, not visible in Windsor's cached list yet (cannot verify it went public); snow-drift did not go out (daily limit); report-card is ready for 02:00 12-18 but not uploaded (limit). Not this desk's job.
 - No title/description/tag fixes requested in RESEARCH.md today; nothing changed on YouTube.
+
+### 2026-12-18 (media desk, 21:40 Kyiv)
+Channel today:
+- Lifetime views (cached Data API): 5th floor HaGCyz_LVps 1480 (10 likes, best), Police 1240, Cake 1166, Lights 1140, report-card T3E-UEw_wn4 1113 (6 likes, public 13:21 UTC, strong start), Parcel 1070, MOM 1236 (9), snow-drift Ntk67oVculc 238 (2, public 18:54 UTC, title carries an extra #funny). Channel: 5 subs, 8 public videos, 7333 views. Per-day Analytics only to 12-15 (no today rows).
+- Comments: 0 from viewers; only our own question under Police. Nothing to reply to or hide. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing (Windsor has no create-playlist action; no playlist_id on any video), so no episodes added. Owner: create it in Studio once; then we add all 8.
+- reply-all PNvoxTbp5K4 is not in the Windsor list at all (not public, maybe removed/private); owner to check in Studio. wave-back is still waiting for the upload limit.
+- No title/description/tag fixes requested in RESEARCH.md today; nothing changed on YouTube.
