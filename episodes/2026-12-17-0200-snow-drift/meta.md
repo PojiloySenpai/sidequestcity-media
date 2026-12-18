@@ -5,3 +5,4 @@ Description: Mrs. Alvarez has until 9 AM to dig out her car. Every scoop lands o
 Tags: shorts, snow, shoveling snow, neighbour, winter, funny animation, retro game, ps2 style, mission passed
 category 23, made_for_kids false, file: out.mp4 (also on drop branch as 2026-12-17-0200-snow-drift.mp4)
 Critic: 7/10 (first pass 6, fixed once). Fingerprint: win at neighbour's expense, MISSION PASSED, winter shovel; next episode must not be winter/shovel.
+Edit 2026-12-18 20:55 (owner request): new ending, she whacks the neighbour with the shovel (cartoon bonk, stars, he is fine). Re-rendered out.mp4 (3.6 MB). Upload tomorrow after 10:00 Kyiv unless owner uploaded it manually.

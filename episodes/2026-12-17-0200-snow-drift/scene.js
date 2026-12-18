@@ -9,6 +9,7 @@ mood({ sky: [.62, .64, .92], ground: [.46, .42, .62], key: [.62, .44, .36], keyD
 nightSky(scene, { top: [.14, .22, .55], mid: [.50, .44, .76], low: [1.0, .66, .58], moon: [0, -1, 0] });
 
 const T0 = 1.3, PER = .25, NS = 8, FLT = .4, TFREE = 3.3, TN = 3.45, TM = 4.55, TBACK = 7.8, DEND = 8.9;
+const THIT = 5.75;
 const relT = (i) => T0 + PER * (i + .6);
 const HER = [-.45, 3.2], CARX = [-1.75, 1.75];
 const P0 = [.45, 1.5, 3.55], P1 = [1.75, 1.55, -.1];
@@ -112,9 +113,13 @@ function pose(t) {
     for (const s of ['L', 'R']) { her.leg[s].hp.rotation.set(-.15 * her.leg[s].s * Math.sin(t * 12.6), 0, her.leg[s].s * .1); her.leg[s].kn.rotation.set(.12, 0, 0); }
     shovelH.position.set(0, .05, .38); shovelH.rotation.set(phi, 0, 0); grip(her, shovelH);
   } else {
-    const a = t - TFREE; her.g.rotation.y = kf(t, [[TFREE, .0], [5.4, 0], [5.9, .3]]); POSE.cheer(her, a * .8, 0); her.hips.position.y = .92 + .14 * Math.abs(Math.sin(a * 7)) * (t < 5.0 ? 1 : Math.max(0, 1 - (t - 5.0) * 2));
-    her.setMood(t < 5.3 ? 'smug' : 'shock'); her.torso.rotation.set(0, 0, .05 * Math.sin(a * 7)); her.head.rotation.set(-.08, kf(t, [[5.0, 0], [5.4, .6]]), 0);
-    shovelH.position.set(0, .88, .05); shovelH.rotation.set(0, 0, 1.5708); grip(her, shovelH);
+    const a = t - TFREE; her.g.rotation.y = kf(t, [[TFREE, .0], [5.0, 0], [5.4, 1.4]]); POSE.cheer(her, a * .8, 0); her.hips.position.y = .92 + .14 * Math.abs(Math.sin(a * 7)) * (t < 5.0 ? 1 : Math.max(0, 1 - (t - 5.0) * 2));
+    her.setMood(t < 5.2 ? 'smug' : t < THIT ? 'grit' : 'smug'); her.torso.rotation.set(0, 0, .05 * Math.sin(a * 7)); her.head.rotation.set(-.08, 0, 0);
+    if (t < 5.3) { shovelH.position.set(0, .88, .05); shovelH.rotation.set(0, 0, 1.5708); } else {
+      const th = t < 5.55 ? lerp(1.5708, 2.4, smooth(5.3, 5.55, t)) : lerp(2.4, 5.2, EASE.in(clamp((t - 5.55) / (THIT - 5.55))));
+      const rec = t > THIT ? .12 * Math.exp(-(t - THIT) * 9) * Math.cos((t - THIT) * 30) : 0;
+      shovelH.position.set(0, .75, .25); shovelH.rotation.set(t < 5.3 ? 0 : th + rec, 0, t < 5.55 ? (1 - smooth(5.3, 5.55, t)) * 1.5708 : 0); her.torso.rotation.x = t > 5.55 && t < THIT ? .3 : 0; }
+    grip(her, shovelH);
     if (t >= 5.0) { for (const s of ['L', 'R']) { her.leg[s].hp.rotation.set(0, 0, her.leg[s].s * .08); her.leg[s].kn.rotation.set(0, 0, 0); } }
   }
   shovelH.visible = true;
@@ -125,7 +130,8 @@ function pose(t) {
     const wx = kf(t, [[TN, 3.0], [4.1, .8]]), wk = t < 4.1;
     nbr.g.position.set(wx, 0, 3.2); nbr.g.rotation.y = kf(t, [[TN, -1.45], [3.95, -1.3], [4.25, 0]]);
     if (wk) { POSE.walk(nbr, (t - TN) * 1.5, 0, .8); nbr.hips.position.y = .92 - .03 * Math.abs(Math.cos((t - TN) * 9)); } else { POSE.idle(nbr, t, 3); nbr.hips.position.y = .92; }
-    nbr.setMood(t < 4.0 ? 'calm' : t < 5.6 ? 'shock' : 'grit'); nbr.head.rotation.set(0, kf(t, [[4.3, 0], [4.7, 0], [5.2, .0]]), 0);
+    nbr.setMood(t < 4.0 ? 'calm' : 'shock'); const hh = t > THIT ? Math.exp(-(t - THIT) * 3.5) : 0, osc = Math.cos((t - THIT) * 14);
+    nbr.head.rotation.set(.35 * hh, .25 * hh * osc, .5 * hh * osc); if (t > THIT) { nbr.torso.rotation.set(-.2 * hh, 0, .25 * hh * osc); nbr.hips.position.y = .92 - .12 * hh; }
     shovelN.position.set(0, .5, .22); shovelN.rotation.set(0, 0, 1.45); grip(nbr, shovelN);
   }
 
@@ -146,6 +152,8 @@ function pose(t) {
   const bt = face ? (t < T0 ? t : 0) : t; for (let k = 0; k < 3; k++) { const ph = mod(bt * 1.4 + k / 3, 1), s = face ? 1 : 0; air.put(0, HER[0] + .06 + .1 * ph, 1.5 + .35 * ph, HER[1] + .25 + .1 * ph, .08 + .26 * ph, .98, .98, 1, .55 * Math.sin(Math.PI * ph) * s, {}); }
   // snowfall
   for (let i = 0; i < 360; i++) { const W = 14, D = 22, Hh = 8, x0 = hash(i, 1) * W, z0 = hash(i, 2) * D, y0 = hash(i, 3) * Hh; const xx = cx - 7 + mod(x0 + .2 * Math.sin(t * .7 + i), W), zz = cz - 20 + mod(z0, D), yy = mod(y0 - .7 * t, Hh); air.put(1, xx, yy, zz, .035 + .025 * hash(i, 5), 1, 1, 1, .8, {}); }
+  if (!face && t > THIT && t < THIT + 1.5) { const q = t - THIT, a = clamp(1 - q / 1.5); for (let k = 0; k < 5; k++) { const an = q * 7 + k * 1.2566; air.put(1, .8 + .32 * Math.cos(an), 1.95 + .06 * Math.sin(q * 9 + k), 3.2 + .32 * Math.sin(an), .32, 1, .88, .2, 1 * a, {}); } }
+  if (!face && t > THIT && t < THIT + .5) { const q = t - THIT; for (let k = 0; k < 8; k++) { const an = hash(k, 77) * 6.28, sp = .6 + hash(k, 78) * 1.4; air.put(0, .5 + Math.cos(an) * sp * q, 1.5 + 1.2 * q - 2 * q * q, 3.3 + Math.sin(an) * sp * q * .6, .3 + .5 * q, .97, .98, 1, .8 * (1 - q / .5), {}); } }
   air.end();
 
   // --- camera

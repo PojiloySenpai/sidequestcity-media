@@ -1,6 +1,6 @@
 import numpy as np, wave
 SR=44100; D=8.9; N=int(SR*D); out=np.zeros(N); tt=np.arange(N)/SR; R=np.random.RandomState(11)
-T0,PER,NS,FLT=1.3,.25,8,.4; TFREE,TN,TM,TBACK=3.3,3.45,4.55,7.8
+T0,PER,NS,FLT=1.3,.25,8,.4; TFREE,TN,TM,TBACK=3.3,3.45,4.55,7.8; THIT=5.75
 rel=lambda i:T0+PER*(i+.6)
 def add(s,t,g=1.):
     i=int(t*SR); j=min(N,i+len(s))
@@ -42,6 +42,10 @@ n=int(.5*SR); t=np.arange(n)/SR; add((np.sin(2*np.pi*196*t)+.5*np.sin(2*np.pi*39
 for k,(a,b,d) in enumerate([(247,233,.22),(233,220,.22),(220,196,.7)]):
     n=int(d*SR); t=np.arange(n)/SR; fr=np.geomspace(a,b,n)*(1+.012*np.sin(2*np.pi*5.5*t)); ph=2*np.pi*np.cumsum(fr)/SR
     s=lp(np.sign(np.sin(ph))*.5+np.sin(ph),.15)*np.minimum(1,t/.02)*np.minimum(1,(d-t)/.05); add(s,TM+.75+k*.24,.32)
+# she winds up, swings: whoosh, then WHACK + dizzy star chimes
+n=int(.3*SR); t=np.arange(n)/SR; add(lp(R.randn(n),.2)*np.sin(np.pi*t/.3)**1.5*1.3,THIT-.28,.5)
+n=int(.3*SR); t=np.arange(n)/SR; add(np.sin(2*np.pi*np.geomspace(260,70,n)*t)*env(n,.001,.07)*1.1+lp(R.randn(n),.5)*env(n,.001,.05)*.9,THIT,.8)
+for k in range(5): add(bell(1760*(1.12**(k%3)),.35),THIT+.2+k*.13,.28)
 out*=np.minimum(1,(D-tt)/.25)
 out/=np.max(np.abs(out))*1.08
 w=wave.open('sfx.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out*32767).astype(np.int16).tobytes()); w.close(); print('ok')
