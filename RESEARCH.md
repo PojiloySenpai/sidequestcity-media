@@ -3,53 +3,54 @@
 Updated daily by the research desk (08:40 Kyiv) and the media desk (21:40 Kyiv). Production reads it.
 
 ## Episode ideas
-_Trend analyst, 2026-12-18. Format B only. Evidence caveat: search gave guides, vendor blogs and channel-stat pages, no live view counts for any PS2 "life as a mission" channel (we may be nearly alone in the niche); the ranking leans on our own like rates (MOM, 5th floor, Cake best). Retro-3D benchmark: [Low Poly Shorts](https://vidanalyze.com/channel/lowpolyshorts/shorts) (~1.3M subs; stats page lists no public Shorts). All ideas: 11-13 s seamless loop (same sound, no fade), first-frame hook text (3-7 words, top third), one gag that reads with sound off, no brands, nobody hurt, adult-relatable. Used already (do not repeat): police, lights, parcel, cake, MOM, 5th floor, reply-all, report-card, snow-drift. Suggested order: 1, 2, 4 (alternates hero and ending, no Granny twice in a row)._
-1. **WAVE BACK** (Dev, sidewalk): hook "SOMEONE WAVED AT ME. WAVE BACK?" A "SOCIAL RISK" HUD fills as Dev waves back; the stranger was waving at the man behind him, they hug, Dev's arm freezes. FAILED / "WAVE WAS NOT FOR YOU". Loop: someone waves in frame one. Title: "I Waved Back at the Wrong Person". Outdoors, public-embarrassment shape (differs from report-card).
-2. **ALARM #9** (Nina, 18, bedroom to street): hook "ALARM #9. SHE'S LATE." Sprint-dress montage, fence hop, last-second bus; school doors locked and dark. FAILED / "TODAY IS SUNDAY". Loop: alarm rings again on the school steps.
-3. **HOLD THE ELEVATOR** (Priya, apartment lobby, not office): hook "DOOR CLOSING. STRANGER RUNNING." Slow-mo jog, "AWKWARD SMILE LEVEL 3"; he takes the stairs. FAILED / "HE TOOK THE STAIRS". Loop: a new runner in frame one.
-4. **SELF-CHECKOUT** (Granny, supermarket, no car/police): hook "UNEXPECTED ITEM IN BAGGING AREA". Each retry adds a wanted star and a siren beep; staff approve; one melon. PASSED / "THE MELON WAS INNOCENT". Loop: beep returns as she re-enters.
-5. **WI-FI HUNT** (Leo, 17, hallway): hook "WI-FI PASSWORD: ???" Signal-bars HUD fills near one door; sticky note on the router. PASSED / "IT WAS ALWAYS PASSWORD123". Loop: router light back to NO SIGNAL. Seeking (not hiding), so differs from report-card.
-6. **SPOILER ALERT** (Zoe, 17, campus): hook "DON'T SPOIL THE FINALE". Dodges spoiler bubbles; friend whispers "I haven't seen it either". PASSED / "NOBODY KNOWS NOTHING". Loop: new friend runs up. No show named. Use after a gap (stealth-shaped).
-7. **DON'T BLINK** (Granny, kitchen): hook "DON'T LOOK AWAY FROM THE POT". Staring contest, HUD "WATCHED POT: 0 BOILS"; she blinks, lid pops. WASTED / "YOU BLINKED". Loop: lid back on. Kitchen is close to cake; use after a gap.
-8. **GROUP PROJECT** (Sam, 15, classroom): hook "GROUP PROJECT: ONLY SAM IS WORKING". Three frozen teammates, teacher says "great teamwork". WASTED / "CARRIED. NO XP." Loop: new project card. School setting close to report-card; place later.
-9. **THE LAST SLICE** (Dev, party kitchen): hook "ONE SLICE LEFT. THREE HANDS." Empty box, note "sorry". FAILED / "THE NOTE WAS LUNCH". Loop: new box slides in. Food-heist shape close to cake: low rank.
+_Trend analyst, 2026-12-19. Format B only. Evidence is LOW: search returned titles/URLs without view counts, and no live PS2 "life as a mission" competitor was found (we may be nearly alone). Soft signals only: a fake-PS2-game parody of a TV show drew wide coverage ([Kotaku](https://kotaku.com/the-pitt-hbo-max-season-2-finale-3-video-game-parody-2000688565), real-brand, not copyable), PS1 low-fi 3D revival ([GamesRadar](https://www.gamesradar.com/uk/exploring-the-resurgence-of-the-low-fi-3d-visual-style-of-the-ps1-era/)), YouTube retro-gaming growth ([YouTube Trends](https://www.youtube.com/trends/articles/retrogaming-community-1000x-growth)). Benchmark: [Low Poly Shorts](https://vidanalyze.com/channel/lowpolyshorts/shorts). Ranking leans on our own like rates (first-person "oh no"/bet ~2x third-person). Treat all as hypotheses. All ideas: 10-12 s seamless loop (same sound, no fade), first-frame hook text (3-7 words, top third), one gag that reads muted, no brands, nobody hurt, adult-relatable. Used already (never repeat): police, lights, parcel, cake, MOM, 5th floor, reply-all, report-card, snow-drift, wave-back. Suggested order: 1, 2, 3, 4, 6 (no hero twice in a row, no Granny twice in a row)._
+1. **HOLD THE ELEVATOR** (Priya, apartment lobby, not office): hook "DOOR CLOSING. STRANGER RUNNING." Slow-mo jog, HUD "AWKWARD SMILE LEVEL 3"; he takes the stairs. FAILED / "HE TOOK THE STAIRS". Loop: a new runner in frame one. After wave-back avoid a second public-embarrassment ending: make the twist the stranger's, not Priya's.
+2. **ALARM #9** (Nina, 18, bedroom to street): hook "ALARM #9. SHE'S LATE." Sprint-dress montage, fence hop, last-second bus; school doors locked. FAILED / "TODAY IS SUNDAY". Loop: alarm rings again on the school steps. Title: "I Set 9 Alarms and Still Missed It".
+3. **SELF-CHECKOUT** (Granny, supermarket, no car/police): hook "UNEXPECTED ITEM IN BAGGING AREA". Each retry adds a wanted star and siren beep; staff approve; one melon. PASSED / "THE MELON WAS INNOCENT". Loop: beep returns as she re-enters.
+4. **WI-FI HUNT** (Leo, 17, hallway): hook "WI-FI PASSWORD: ???" Signal-bars HUD fills near one door; sticky note on the router. PASSED / "IT WAS ALWAYS PASSWORD123". Loop: router light back to NO SIGNAL. Seeking, not hiding (differs from report-card).
+5. **GROUP PROJECT** (Sam, 15, classroom): hook "GROUP PROJECT: ONLY SAM IS WORKING". Three frozen teammates, teacher says "great teamwork". WASTED / "CARRIED. NO XP." Loop: new project card. School setting: keep 2+ slots from report-card.
+6. **BATTERY 1%** (Mia, street and café): hook "BATTERY 1%. FIND A SOCKET." Battery HUD drains while she dodges cables; reaches the outlet. PASSED / "SCREEN WENT BLACK ANYWAY". Loop: icon resets to 1%.
+7. **3 AM FRIDGE** (Dad, dark kitchen, no Mom plot): hook "3 AM. DON'T WAKE THE HOUSE." Stealth noise meter; fridge light blinds him; a spoon appears behind him. FAILED / "SHE WANTED SOME TOO" (or "THE CAT WANTED SOME"). Loop: fridge light off. Kitchen is close to cake: use after a gap.
+8. **SPOILER ALERT** (Zoe, 17, campus): hook "DON'T SPOIL THE FINALE". Dodges spoiler bubbles; friend whispers "I haven't seen it either". PASSED / "NOBODY KNOWS NOTHING". Loop: new friend runs up. No show named.
+9. **DON'T BLINK** (Granny, kitchen): hook "DON'T LOOK AWAY FROM THE POT". HUD "WATCHED POT: 0 BOILS"; she blinks, lid pops. WASTED / "YOU BLINKED". Loop: lid back on. Use after a gap from cake/fridge.
 10. **LAST SPOT** (Granny, mall lot): hook "LAST SPOT. TWO CARS." Rock-paper-scissors duel; 40 spots free. PASSED / "THERE WERE 40 SPOTS". Closest to the weak Police shape: use last.
-- Backlog from 12-17 not yet used: BATTERY 1% (Mia), SNOOZE x9 merged into ALARM #9, HIDE THE TEST (now report-card), FRIDGE RAID 3 AM (Dad; after a gap).
+- Dropped: THE LAST SLICE (too close to cake).
 
 ## What works / what doesn't
-_Channel analyst + trend analyst, 2026-12-18 (Windsor youtube, account 200501). Data API cache is the same 06:41 UTC pull as yesterday evening; Analytics quota was exhausted (resets about 10:00 Kyiv), so no per-day rows, avg view %, shares or subs today. Pull Analytics in the morning after the reset, not before. No take-off, no flop._
+_Channel analyst + trend analyst, 2026-12-19 (Windsor youtube, account 200501). Data API current; Analytics per-day rows only to 12-16 (quota resets about 10:00 Kyiv; pull in the morning after the reset), so no avg view %, subs or per-day for the newest videos. No take-off, no flop._
 
-| Video | Len | Public (UTC) | Views | Likes | Like rate |
-|---|---|---|---|---|---|
-| Granny vs Police R6PTQaf2c3Y | 10 s | 12-14 | 1237 | 4 | 0.32% |
-| Christmas Lights z1bU-ms7MGY | 9 s | 12-14 | 1140 | 6 | 0.53% |
-| Parcel SGql2xekAIM | 10 s | 12-15 | 1070 | 3 | 0.28% |
-| Cake A7aH5OaV0cg | 10 s | 12-16 09:12 | 1084 | 7 | 0.65% |
-| MOM fZQigt1T0_A | 11 s | 12-16 12:22 | 1002 | 9 | 0.90% |
-| 5th floor HaGCyz_LVps | 13 s | 12-16 16:06 | **1480** | 10 | 0.68% |
-| reply-all PNvoxTbp5K4 | ? | sched. 12-17 16:00 Kyiv | not visible | | |
+| Video | Len | Public (UTC) | Views | Likes | Like rate | Avg view % (day 1) |
+|---|---|---|---|---|---|---|
+| 5th floor HaGCyz_LVps | 13 s | 12-16 16:06 | **1482** | 10 | 0.67% | 106% |
+| MOM fZQigt1T0_A | 11 s | 12-16 12:22 | 1236 | 9 | 0.73% | 119% |
+| Police R6PTQaf2c3Y | 10 s | 12-14 12:55 | 1240 | 4 | 0.32% | 129% |
+| Cake A7aH5OaV0cg | 10 s | 12-16 09:12 | 1166 | 7 | 0.60% | 150% |
+| Lights z1bU-ms7MGY | 9 s | 12-14 17:00 | 1141 | 6 | 0.53% | 192% |
+| report-card T3E-UEw_wn4 | 10 s | 12-18 13:21 | 1138 | 6 | 0.53% | n/a |
+| Parcel SGql2xekAIM | 10 s | 12-15 09:28 | 1070 | 3 | 0.28% | 126% |
+| snow-drift Ntk67oVculc | 9 s | 12-18 18:54 | 1019 | 2 | 0.20% | n/a |
+| reply-all PNvoxTbp5K4 | ? | sched. 12-17 16:00 Kyiv | not in Windsor | | | |
 
-- Burst-and-plateau: five of six sit at about 1,000-1,250 (+2 to +6 since yesterday); 5th floor is 1.2-1.5x the rest, not a take-off (bar: >3x at same age). 5 subs (12-17, unverified today), 0 viewer comments; our own question comment on Police got no reply, so comment-bait alone does not work.
-- Last verified retention (12-17): Police 129%, Lights 192% average view duration, i.e. loops give 1-2 replays per view. Guides give no measured loop gain ([CapCut guide](https://www.capcut.com/create/looping-narrative-hooks-watch-time)); our own data does.
-- First-person "oh no"/bet titles get about twice the like rate (MOM 0.90%, 5th floor 0.68%, Cake 0.65%) of third-person descriptive ones (Police 0.32%, Parcel 0.28%).
-- Hooks: swipe decision in about 1 s; 3-7 words on screen in the top third, show the payoff not the setup ([vidIQ](https://vidiq.com/blog/post/viral-video-hooks-youtube-shorts/)); about 85% of mobile viewers reportedly watch muted (guide claim), so the gag must read silently.
-- Length: guides favour 15-30 s memes, but our 10-13 s loops already replay; keep 11-13 s.
-- Template risk: re-skinned templates travel ([Anijam trends, vendor blog, unverified](https://www.anijam.ai/blog/youtube-shorts-trends/)) but look like a factory; vary hero, place and ending every time.
-- Next episodes: 11-13 s clean loop; first-frame bet/countdown/question; first-person title, 4-8 words, one emoji, ending ` #shorts`; end on an on-screen question or choice; fresh hero and setting; no snow/shovel until snow-drift is out; the episode after report-card must not be parent/home/hide.
-- Owner checks in Studio: did reply-all go public at 16:00 Kyiv on 12-17 (Windsor cannot see it); report-card status; delete private duplicates (Cake OUsfZJERwVU, earth-measured copy nBkAY7NBs1Q); create playlist "Missions".
-- Slot test (16:00 / 02:00 vs 13:00 / 19:00): not decidable yet; re-evaluate when Analytics works and reply-all has about 2 days of data.
+- Fixed-seed burst: every video reaches about 1,000-1,250 views within about a day, then goes flat (+0 to +2/day). snow-drift jumped 238 to 1019 overnight. Title, slot and hero move views less than +-25%; the best video is 1.2x the median (bar for a take-off: >3x at same age). Likes and retention are the only things that differ. Slot test (16:00/02:00 vs 13:00/19:00) is not decidable and slot looks like a weak lever.
+- Loops work: average view % 106-192%, i.e. 1-2 replays per view; the 9 s Lights has the highest (192%), the 13 s 5th floor the lowest (106%) though it has the most views and likes.
+- First-person "oh no"/bet titles (MOM, 5th floor, Cake) get 0.6-0.7% likes, about 2x third-person descriptive ones (Police 0.32%, Parcel 0.28%); third-person winter/shovel snow-drift is lowest (0.20%). An extra #funny tag adds nothing.
+- 5 subs, 8 public videos, 0 viewer comments; our own question comment on Police got no replies, so comment-bait alone does not work.
+- Hooks: swipe decision in about 1 s; 3-7 words on screen in the top third, show the payoff not the setup ([vidIQ](https://vidiq.com/blog/post/viral-video-hooks-youtube-shorts/)); guides claim about 85% watch muted, so the gag must read silently. Guides favour 15-30 s, but our 10-13 s loops already replay.
+- Template risk: re-skinned templates travel ([Anijam, vendor blog, unverified](https://www.anijam.ai/blog/youtube-shorts-trends/)) but look like a factory; vary hero, place and ending every time.
+- Next episodes: 10-11 s (never above 13 s), perfect loop; first-frame bet/countdown/question; first-person title, 4-8 words, one emoji, ending ` #shorts` only; fresh hero and setting; no Granny twice in a row, no winter, no parent/home/hide.
+- Owner checks in Studio: is reply-all PNvoxTbp5K4 public, private or removed; create playlist "Missions"; delete private duplicates (Cake OUsfZJERwVU, earth-measured nBkAY7NBs1Q). wave-back can go up after 10:00 Kyiv for the 16:00 slot if the limit is free.
 
 ## Platform rules & timing
-_Platform analyst, short check 2026-12-18 (Friday): no policy or algorithm change found after 2026-12-04. Only third-party roundup items (month-level dates): [SocialBee, 2026-12-14](https://socialbee.com/blog/youtube-updates/) lists Shorts thumbnail editing for all creators (already known) and limited tests of a template feed, AI editing and topic feeds. No first-party item. Search coverage was thin; a full review runs Monday._
+_Platform analyst, short check 2026-12-19 (Saturday): no new first-party or reputable rule, policy, algorithm or monetization change found; nothing makes current practice riskier. Search coverage thin (no day-level dates); full review runs Monday and should re-check the YouTube blog, Creator Insider and YouTube Help directly._
 - Slots in use: 16:00 and 02:00 Kyiv (owner test since 2026-12-15).
 - **Monetization change 2027-02-01:** Shorts revenue share only for channels with >=10M qualified Shorts views in 90 days; new YPP applicants need 8,000 watch hours/365 d or 20M Shorts views/90 d. We are far below: optimise for growth and retention ([YouTube blog](https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/), [Tubefilter](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/)).
-- Inauthentic/mass-produced content (third-party: [TechCrunch 2026-07-20](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/), [Tubefilter 2026-07-13](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/)): content must vary materially; our rule (new place/hero/gag, no re-skinned re-uploads) is the defence.
-- Originality: re-uploaded Shorts get less reach since Oct 2026 ([Android Headlines](https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html)).
+- Inauthentic/mass-produced content (third-party: [TechCrunch 2026-07-20](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/), [Tubefilter 2026-07-13](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/)): content must vary materially; our rule (new place/hero/gag, no re-skinned re-uploads) is the defence. The risky pattern would be near-identical episodes.
+- Originality: re-uploaded Shorts get less reach since Oct 2026 ([9to5Google 2026-10-02](https://9to5google.com/2026/10/02/youtube-wont-recommend-unoriginal-shorts/), [Android Headlines](https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html)).
 - AI disclosure unchanged ([YouTube blog 2026-05-27](https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/?pubDate=20260527)); stylised 3D likely not covered; answer honestly if asked.
 - Shorts length: up to 3 minutes ([YouTube Help](https://support.google.com/youtube/answer/15424877)); a Short over 1 min with a copyright claim is blocked. Only own synthesized SFX; made-for-kids stays false.
 - Watch item (not new): YouTube can override made-for-kids for child-looking animation, switching off comments and personalised ads; appeal only ([PPC Land, 2026-04-25, third-party](https://ppc.land/youtubes-coppa-deadline-hits-what-the-audience-setting-rules-really-mean/)). Keep jokes adult-relatable; if Studio shows an unexplained "made for kids" label or comments vanish, appeal.
 - Tools: Shorts series (2026-11-19), custom Shorts thumbnails in Studio mobile (2026-11-23).
-- Timing ([Buffer](https://buffer.com/resources/best-time-to-post-on-youtube/), mixed long-form and Shorts): Thu-Sat best, Mon-Tue weakest, evenings local peak. No change; keep 16:00 / 02:00 until own per-video data exists.
+- Timing ([Buffer](https://buffer.com/resources/best-time-to-post-on-youtube/), third-party, mixed long-form and Shorts): Thu-Sat best, Mon-Tue weakest, local evenings peak. No change; keep 16:00 / 02:00 until own per-video data exists.
 
 ## Viewer ideas
 _(from comments)_
@@ -58,6 +59,7 @@ _(from comments)_
 - (2026-12-16: still no viewer comments, no ideas to collect)
 - (2026-12-17: still no viewer comments, no ideas to collect)
 - (2026-12-18: still no viewer comments, no ideas to collect)
+- (2026-12-19: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
