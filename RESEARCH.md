@@ -60,6 +60,7 @@ _(from comments)_
 - (2026-12-17: still no viewer comments, no ideas to collect)
 - (2026-12-18: still no viewer comments, no ideas to collect)
 - (2026-12-19: still no viewer comments, no ideas to collect)
+- (2026-12-19 evening: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -97,3 +98,11 @@ Channel today:
 - Playlist "Missions": still missing (Windsor has no create-playlist action; no playlist_id on any video), so no episodes added. Owner: create it in Studio once; then we add all 8.
 - reply-all PNvoxTbp5K4 is not in the Windsor list at all (not public, maybe removed/private); owner to check in Studio. wave-back is still waiting for the upload limit.
 - No title/description/tag fixes requested in RESEARCH.md today; nothing changed on YouTube.
+
+### 2026-12-19 (media desk, 21:40 Kyiv)
+Channel today:
+- Lifetime views (Data API): channel 9,497 views, 5 subs, 9 public videos. 5th floor HaGCyz_LVps 1483 (10 likes, best of the week), Police 1240, MOM 1236 (9), Cake 1166 (7), Lights 1141, report-card 1137 (6), Parcel 1070, snow-drift 1007 (3), wave-back DFeqrhL0w88 44 (0 likes, first hours). Per-day Analytics still only to 12-16: no today rows for views, subs or retention.
+- Comments: 0 from viewers; only our own question under Police. Nothing to reply to, hide or moderate. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing (no playlist_id on any video; Windsor has no create-playlist action), so no episodes added. Owner: create it once in Studio, then we add all 9.
+- Odd: wave-back DFeqrhL0w88 shows as public with published_at 08:30 UTC (10:30 Kyiv), though it was scheduled for 16:00 Kyiv; owner to check in Studio whether it went out early or the timestamp is the upload time. reply-all PNvoxTbp5K4 still absent from Windsor.
+- No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube (snow-drift keeps its extra #funny tag, no gain, no harm).
