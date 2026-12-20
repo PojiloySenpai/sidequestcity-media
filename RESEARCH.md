@@ -64,6 +64,7 @@ _(from comments)_
 - (2026-12-18: still no viewer comments, no ideas to collect)
 - (2026-12-19: still no viewer comments, no ideas to collect)
 - (2026-12-19 evening: still no viewer comments, no ideas to collect)
+- (2026-12-20 evening: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -109,3 +110,11 @@ Channel today:
 - Playlist "Missions": still missing (no playlist_id on any video; Windsor has no create-playlist action), so no episodes added. Owner: create it once in Studio, then we add all 9.
 - Odd: wave-back DFeqrhL0w88 shows as public with published_at 08:30 UTC (10:30 Kyiv), though it was scheduled for 16:00 Kyiv; owner to check in Studio whether it went out early or the timestamp is the upload time. reply-all PNvoxTbp5K4 still absent from Windsor.
 - No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube (snow-drift keeps its extra #funny tag, no gain, no harm).
+
+### 2026-12-20 (media desk, 21:40 Kyiv)
+Channel today:
+- Lifetime views (Data API, cached): 10 public videos, per-video sum 11,244 views, 57 likes. Channel table (stale): 5 subs, 10,066 views. 5th floor HaGCyz_LVps 1484 (10 likes, best of the week by views), report-card T3E-UEw_wn4 1429 (+292 since yesterday), MOM 1237, Police 1240, snow-drift 1236 (+229), Cake 1166, Lights 1141, Parcel 1070. New today: battery erfBDGgw1IY 1177 views / 9 likes in about 12 h (0.76% like rate, best so far). Per-day Analytics still stops at 12-17: no today rows for views, subs or retention.
+- Comments: 0 from viewers; only our own question under Police. Nothing to reply to, hide or moderate. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing (Windsor has no create-playlist action; no playlist_id), so no episodes added. Owner: create it once in Studio, then we add all 10.
+- Release watch: battery erfBDGgw1IY went public 09:35 UTC (11:35 Kyiv), about 4.4 h before its 16:00 Kyiv schedule (third early release in a row after wave-back). FLAG: wave-back DFeqrhL0w88 has 64 views after about 37 h (<150 at 24 h), shape or burst is failing. reply-all PNvoxTbp5K4 still absent from Windsor (owner: check in Studio); private duplicates (Cake OUsfZJERwVU, earth-measured nBkAY7NBs1Q) are not in the public list, owner to delete.
+- No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube (snow-drift keeps its extra #funny).
