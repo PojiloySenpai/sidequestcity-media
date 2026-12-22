@@ -67,6 +67,7 @@ _(from comments)_
 - (2026-12-20 evening: still no viewer comments, no ideas to collect)
 - (2026-12-21 morning: still no viewer comments, no ideas to collect)
 - (2026-12-21 evening: still no viewer comments, no ideas to collect)
+- (2026-12-22 evening: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -133,4 +134,12 @@ Channel today:
 - Comments: 0 from viewers on every video (only our own question under Police). Nothing to reply to, hide or moderate. No spam, strikes or policy warnings visible.
 - Playlist "Missions": still missing and Windsor has no create-playlist action (only add/remove video), no playlist_id on any video, so no episodes added. Owner: create it once in Studio, then we add all 11.
 - Release watch: no new public video today (skip-ad 7fKuuHIRS8M went public 12-20 21:40 UTC, owner upload). FLAG: missions.md says Claude uploaded skip-ad as LMc6M1c-m5Y (private, publish_at 12-21 16:00 Kyiv) but that id is absent from the Windsor list 5.5 h after its slot: possible duplicate of 7fKuuHIRS8M, owner to check in Studio and delete if so. reply-all PNvoxTbp5K4 still absent; private duplicates (Cake OUsfZJERwVU, earth-measured nBkAY7NBs1Q) to delete.
+- No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube.
+
+### 2026-12-22 (media desk, 21:40 Kyiv)
+Channel today:
+- Lifetime (Data API): 12 public videos, per-video sum 13,569 views and 70 likes; channel table (stale) 5 subs, 12,549 views. New today: last-gift Rictq9OCOpc 1014 views / 1 like (0.10%, weakest like rate of the new videos). Best by views: 5th floor HaGCyz_LVps 1486, report-card 1432; best like rate: battery 0.89%, skip-ad 0.81%. Per-day Analytics only reaches 12-19 (no today rows: no daily views, subs or retention).
+- Comments: 0 from viewers on every video (only our own question under Police). Nothing to reply to, hide or moderate. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing; no playlist_id exists and Windsor has no create-playlist action, so none of the 12 videos were added. Owner: create it once in Studio, then we add all.
+- Release watch: last-gift Rictq9OCOpc went public 11:36 UTC (13:36 Kyiv), about 2.4 h before its 16:00 Kyiv slot (14:00Z), fourth early release. FLAG: wave-back DFeqrhL0w88 still 74 views. reply-all PNvoxTbp5K4, LMc6M1c-m5Y and private duplicates still absent from Windsor (owner: check in Studio).
 - No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube.
