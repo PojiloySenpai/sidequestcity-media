@@ -72,6 +72,7 @@ _(from comments)_
 - (2026-12-21 morning: still no viewer comments, no ideas to collect)
 - (2026-12-21 evening: still no viewer comments, no ideas to collect)
 - (2026-12-22 evening: still no viewer comments, no ideas to collect)
+- (2026-12-23 evening: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -150,3 +151,11 @@ Channel today:
 
 ### 2026-12-23 (research desk)
 - last-gift Rictq9OCOpc 1,038 views / 1 like (0.10%), public 2 h 23 min early; Police shows 1 comment (text unread, quota); no platform rule change (short Wednesday check). Analytics quota resets 10:00 Kyiv.
+
+### 2026-12-23 (media desk, 21:40 Kyiv)
+Channel today:
+- Lifetime (Data API): 13 public videos, per-video sum 14,676 views / 75 likes; channel table 5 subs, 13,597 views (stale). New today: toothpaste anB1k6f4Bmc 1,074 views / 5 likes (0.47%) in ~11 h. Best by views: 5th floor 1,486, report-card 1,432. Per-day Analytics reaches only 12-20 (no today rows: no daily views, subs, retention).
+- Comments: 0 from viewers (only our own question under Police). Nothing to reply to, hide or moderate. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing; no playlist_id exists and Windsor has no create-playlist action, so none of the 13 videos were added. Owner: create it once in Studio, then we add all.
+- Release watch: toothpaste went public 08:38 UTC (10:38 Kyiv), ~5.3 h before its 16:00 Kyiv slot (14:00Z), fifth early release. wave-back DFeqrhL0w88 still a flop (75 views). reply-all PNvoxTbp5K4, LMc6M1c-m5Y and private duplicates still absent from Windsor (owner: check in Studio).
+- No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube.
