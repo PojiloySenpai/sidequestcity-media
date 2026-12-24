@@ -75,6 +75,7 @@ _(from comments)_
 - (2026-12-21 evening: still no viewer comments, no ideas to collect)
 - (2026-12-22 evening: still no viewer comments, no ideas to collect)
 - (2026-12-23 evening: still no viewer comments, no ideas to collect)
+- (2026-12-24 evening: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -164,3 +165,11 @@ Channel today:
 
 ### 2026-12-24 (research desk)
 - Windsor Data API: 13 public videos, no new upload; toothpaste 1,074 views / 5 likes (0.47%, public 5 h 21 min early); last-gift 1,044; wave-back 75; Police has the only comment. No platform rule change (short Thursday check). Analytics quota still used (resets 10:00 Kyiv).
+
+### 2026-12-24 (media desk, 21:40 Kyiv)
+Channel today:
+- Lifetime (Data API): 13 public videos, per-video sum 14,812 views / 75 likes; channel table 5 subs, 14,814 views. No new public video today (16:00 sock-count and 02:00 one-trip both SKIPPED below the critic gate); nothing grew more than a few views since yesterday. Per-day Analytics reaches only 12-21 (no today rows: no daily views, subs or retention). Best of the last 7 days: report-card T3E-UEw_wn4 by views (1,432), battery erfBDGgw1IY by like rate (0.89%).
+- Comments: 0 from viewers on every video (the only comment is our own question under Police). Nothing to reply to, hide or moderate. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing; no playlist_id exists and Windsor has no create-playlist action, so none of the 13 videos were added. Owner: create it once in Studio, then we add all.
+- Release watch: no video went public today. wave-back DFeqrhL0w88 still a flop (75 views). reply-all PNvoxTbp5K4, LMc6M1c-m5Y and private duplicates (Cake OUsfZJERwVU, earth-measured nBkAY7NBs1Q) still absent from Windsor (owner: check in Studio).
+- No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube.
