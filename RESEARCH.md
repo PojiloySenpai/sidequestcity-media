@@ -77,6 +77,7 @@ _(from comments)_
 - (2026-12-22 evening: still no viewer comments, no ideas to collect)
 - (2026-12-23 evening: still no viewer comments, no ideas to collect)
 - (2026-12-24 evening: still no viewer comments, no ideas to collect)
+- (2026-12-25 evening: still no viewer comments, no ideas to collect)
 
 ## Channel today
 _(media manager notes)_
@@ -177,3 +178,11 @@ Channel today:
 
 ### 2026-12-25 (research desk)
 - Windsor YouTube quota exhausted for all tables, no stats today (baseline 12-24: 13 public videos, about 14.7k views, 75 likes, 5 subs). No upload on 12-24; no platform rule change (short Friday check). Ideas refreshed; one-trip retry is first in line.
+
+### 2026-12-25 (media desk, 21:40 Kyiv)
+Channel today:
+- Channel (Data API): 5 subs, 14 public videos, 15,091 views; per-video sum about 15.2k views / 80 likes. New today: signal-zone cUdl58l6y9E 1,185 views / 3 likes (0.25%). Per-day Analytics reaches only 12-22 (no daily views, subs or retention for today). Best of the last 7 days: toothpaste anB1k6f4Bmc 1,353 views (0.37% likes); best like rate battery erfBDGgw1IY 0.89%, skip-ad 7fKuuHIRS8M 0.81%.
+- Comments: 0 from viewers on every video (only our own question under Police). Nothing to reply to, hide or moderate. No spam, strikes or policy warnings visible.
+- Playlist "Missions": still missing; Windsor has no create-playlist action, so none of the 14 videos were added. Owner: create it once in Studio, then we add all.
+- Release watch: signal-zone went public 14:00:18 UTC, exactly on its 16:00 Kyiv slot (UTC `Z` format works). wave-back DFeqrhL0w88 still a flop (75 views). reply-all PNvoxTbp5K4, LMc6M1c-m5Y and private duplicates still absent from Windsor (owner: check in Studio).
+- No title/description/tag fixes requested in RESEARCH.md; nothing changed on YouTube.
